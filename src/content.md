@@ -24,7 +24,7 @@ budget, deadline, bugs, features promises non délivrées, motivation, ...
 ## Qui a déjà vu un projet parfait ?
 
 <div class="notes">
-budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins ...
+budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
 </div>
 
 ![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
@@ -178,8 +178,6 @@ qui parlent du boulot de dèv<br/>
 je les ai reformulés<br/>
 </div>
 
-. . .
-
 ::: { .left }
 
 > - livrer souvent
@@ -190,8 +188,6 @@ je les ai reformulés<br/>
 > - faire un logiciel fonctionnel
 
 :::
-
-. . .
 
 ::: { .right }
 
@@ -246,6 +242,8 @@ je voulais faire un talk : 15 fausses pratiques Agile<br/>
 "le développement de logiciels Agile-du-cul"<br/>
 </div>
 
+. . .
+
 ::: { .right }
 
 ![Le Manifeste Agile-du-cul](Manifesto Half-Arsed.png){ style="height: 450px;" }
@@ -283,10 +281,6 @@ Uncle Bob en a proposé 12 principes<br/>
 
 ## Les pratiques Craft
 
-<div class="notes">
-basé sur le programme d'Alpes Craft 2023
-</div>
-
 > - TDD/baby steps
 > - ATDD/BDD
 > - DDD (patterns stratégique et tactique : ES, Hexa, bus, ...)
@@ -299,7 +293,8 @@ basé sur le programme d'Alpes Craft 2023
 > - ...
 
 <div class="notes">
-vraiment le versant technique des choses
+vraiment le versant technique des choses<br/>
+basé sur le programme d'Alpes Craft 2023<br/>
 </div>
 
 # Mon avis { data-background-image="nadir-syzygy-den6gTowZKs-unsplash.jpg" }
@@ -312,7 +307,7 @@ vraiment le versant technique des choses
 > - Faire plutôt que d'échouer à planifier
 
 <div class="notes">
-Definition of done
+Definition of done<br/>
 </div>
 
 ## Responsabilisation et autonomie professionnelle
@@ -362,6 +357,8 @@ eh bien voilà plein de ressources !
 </div>
 
 # Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
+
+--------------
 
 > - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/)
 > - Meetups :
