@@ -263,6 +263,8 @@ fake Agile, no true scotsman<br/>
 dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
 </div>
 
+## No true Scotsman { data-background-image="lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" }
+
 # 2009 : une descendance de l'Agile { data-background-image="birth_prep Markus Spiske Unsplash.png" }
 
 . . .
@@ -296,10 +298,26 @@ basé sur le programme d'Alpes Craft 2023
 > - maîtrise des outils
 > - ...
 
-## 
+<div class="notes">
+vraiment le versant technique des choses
+</div>
 
+# Mon avis { data-background-image="nadir-syzygy-den6gTowZKs-unsplash.jpg" }
 
-# Mon avis
+## Getting sh*t done
+
+> - Transparence sur l'avancement
+> - Emphase sur le fait de **terminer**
+> - Distinction entre aboutir et livrer de la valeur
+> - Faire plutôt que d'échouer à planifier
+
+<div class="notes">
+Definition of done
+</div>
+
+## Responsabilisation et autonomie professionnelle
+
+. . .
 
 > J’hallucine de la chasse aux sorcières des managers sur Linkedin.
 > [...]
@@ -318,15 +336,30 @@ basé sur le programme d'Alpes Craft 2023
 
 -- [Définition du "mérite" sur Larousse.fr](https://www.larousse.fr/dictionnaires/francais/m%C3%A9rite/50639)
 
+<div class="notes">
+réciproque : engagement utiles et atteignables => motivation à les atteindre, engagement
+</div>
 
-cocon de responsabilité et d'objectifs atteignables et utiles
-différence de position entre chefproj et PO : aboutir vs livrer de la valeur
-avoir son mot à dire, être partie-prenante, 
-accompagner le changement plutôt que le subir #Tao
-transparence sur ce qui est fait, emphase sur le fait de terminer
-pas de plan CLAIR longtemps à l'avance, certain de changer
-l'humain dans notre travail, la fierté
+## Implication
 
+> - Taylorisme
+> - Devenir partie-prenante
+> - Accompagner le changement
+> - Être serein
+> - Être humain
+> - Être fier
+
+<div class="notes">
+sérénité
+</div>
+
+# Sondage final { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
+
+Qui va reconsidérer son avis sur l'Agile ?
+
+<div class="notes">
+eh bien voilà plein de ressources !
+</div>
 
 # Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
 
@@ -369,6 +402,8 @@ l'humain dans notre travail, la fierté
 * Photo by [Markus Spiske on Unsplash](https://unsplash.com/photos/L6rjVRIVThA) that I do not have the license for
 * Screenshot of [manifesto.softwarecraftsmanship.org](http://manifesto.softwarecraftsmanship.org/)
 * Photo by <a href="https://unsplash.com/@matthewosborn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matthew Osborn</a> on <a href="https://unsplash.com/photos/wMRIcT86SWU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+* Photo by <a href="https://unsplash.com/@nadir_syzygy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nadir sYzYgY</a> on <a href="https://unsplash.com/photos/den6gTowZKs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+
 
 # { .blank data-background-image="theme/image page de fin.jpg" }
 
