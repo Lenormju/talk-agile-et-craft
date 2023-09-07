@@ -8,12 +8,12 @@ lang: fr
 
 # Petit sondage pour commencer { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
 
-## Qui a une vision négative de l' "Agile" ?
+# Qui a une vision négative de l' "Agile" ?
 
 ![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
 
 
-## Qui a déjà vu un projet couler ?
+# Qui a déjà vu un projet couler ?
 
 <div class="notes">
 budget, deadline, bugs, features promises non délivrées, motivation, ...
@@ -21,7 +21,7 @@ budget, deadline, bugs, features promises non délivrées, motivation, ...
 
 ![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
 
-## Qui a déjà vu un projet parfait ?
+# Qui a déjà vu un projet parfait ?
 
 <div class="notes">
 budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
@@ -29,7 +29,7 @@ budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas
 
 ![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
 
-## Constat
+# Constat
 
 > - debout
 > - bras gauches
@@ -41,23 +41,23 @@ trop de bras gauches<br/>
 pas assez de bras droits<br/>
 </div>
 
-## Solution ?
+# Solution ?
 
 ![Être Agile !](petr-ruzicka-Pg7_TlRk55s-unsplash.jpg){ style="height: 450px;" }
 
 # D'où ça vient tout ce bazar ?? { data-background-image="julien-tromeur-gzo9NbuFxkk-unsplash.jpg" }
 
-## Les années 50 et 60 { data-background-image="diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" }
+# Les années 50 et 60 { data-background-image="diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" }
 
 <div class="notes">
 on skip
 </div>
 
-## 1968 : le triangle d'or de la gestion de projet
+# 1968 : le triangle d'or de la gestion de projet
 
-![](ProjM_costtriangle_856_FR.jpg){ style="height: 650px;" }
+![](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
 
-## 1975 : les jours-hommes
+# 1975 : les jours-hommes
 
 <div class="notes">
 les projets grossissent, les attentes aussi<br/>
@@ -86,7 +86,7 @@ The Mythical Man-Month
 
 :::
 
-## 1986 : la "découverte" de la complexité
+# 1986 : la "découverte" de la complexité
 
 <div class="notes">
 l'industrie continue de chercher des solutions pour réussir les projets<br/>
@@ -124,11 +124,11 @@ le logiciel est une industrie un peu à part :<br/>
 - et on ne sait pas comment le développer, on ne partage pas assez nos expériences et techniques<br/>
 </div>
 
-## 1990~99 : les méthodes "légères"
+# 1990~99 : les méthodes "légères"
 
 . . .
 
-![Kent Beck](Kent_Beck_1.jpg){ style="height: 250px;" }
+![Kent Beck](Kent_Beck_1.jpg){ style="height: 200px;" }
 
 <div class="notes">
 effervescence des méthodes pour replacer Waterfall
@@ -138,7 +138,7 @@ effervescence des méthodes pour replacer Waterfall
 
 ::: { .left }
 
-![1999 : Extreme Programming](Extreme_Programming.svg.png){ style="height: 400px;" }
+![1999 : Extreme Programming](Extreme_Programming.svg.png){ style="height: 350px;" }
 
 :::
 
@@ -151,7 +151,7 @@ keynote d'Alpes Craft 2023<br/>
 
 ::: { .right }
 
-![1996 : SCRUM (v1.5?)](Body-Image-2.png){ style="height: 400px;" }
+![1996 : SCRUM (v1.5?)](Body-Image-2.png){ style="height: 350px;" }
 
 :::
 
@@ -162,16 +162,16 @@ pull versus Push, queueing theory, ...<br/>
 
 # 2001 : la naissance de l'Agile { data-background-image="roger-chapman-jAOaFkCwwg0-unsplash.jpg" }
 
-## Le Manifeste
+# Le Manifeste
 
-![The Agile Manifesto](Manifeste Agile.png){ style="height: 600px;" }
+![The Agile Manifesto](Manifeste Agile.png){ style="height: 550px;" }
 
 <div class="notes">
 4 valeurs<br/>
 insister sur l'empirisme "nous avons trouvé" et le partage<br/>
 </div>
 
-## Les 12 principes
+# Les 12 principes
 
 <div class="notes">
 qui parlent du boulot de dèv<br/>
@@ -205,7 +205,7 @@ je les ai reformulés<br/>
 confiance, respect<br/>
 </div>
 
-## Les signataires
+# Les signataires
 
 <div class="notes">
 17 influenceurs "thought leaders" :<br/>
@@ -261,7 +261,7 @@ fake Agile, no true scotsman<br/>
 dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
 </div>
 
-## No true Scotsman { data-background-image="lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" }
+# No true Scotsman { data-background-image="lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" }
 
 # 2009 : une descendance de l'Agile { data-background-image="birth_prep Markus Spiske Unsplash.png" }
 
@@ -269,9 +269,9 @@ dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
 
 * "Craftsmanship over Crap" - Uncle Bob
 
-## Le Manifeste de l'Artisanat Logiciel
+# Le Manifeste de l'Artisanat Logiciel
 
-![The Software Craft Manifesto](Craft Manifesto.png){ style="height: 600px;" }
+![The Software Craft Manifesto](Craft Manifesto.png){ style="height: 550px;" }
 
 <div class="notes">
 4 valeurs<br/>
@@ -279,7 +279,7 @@ insister sur la pratique et l'entraide<br/>
 Uncle Bob en a proposé 12 principes<br/>
 </div>
 
-## Les pratiques Craft
+# Les pratiques Craft
 
 > - TDD/baby steps
 > - ATDD/BDD
@@ -299,7 +299,7 @@ basé sur le programme d'Alpes Craft 2023<br/>
 
 # Mon avis { data-background-image="nadir-syzygy-den6gTowZKs-unsplash.jpg" }
 
-## Getting sh*t done
+# Getting sh*t done
 
 > - Transparence sur l'avancement
 > - Emphase sur le fait de **terminer**
@@ -310,7 +310,7 @@ basé sur le programme d'Alpes Craft 2023<br/>
 Definition of done<br/>
 </div>
 
-## Responsabilisation et autonomie professionnelle
+# Responsabilisation et autonomie professionnelle
 
 . . .
 
@@ -335,7 +335,7 @@ Definition of done<br/>
 réciproque : engagement utiles et atteignables => motivation à les atteindre, engagement
 </div>
 
-## Implication
+# Implication
 
 > - Taylorisme
 > - Devenir partie-prenante
