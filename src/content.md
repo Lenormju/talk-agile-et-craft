@@ -1,31 +1,55 @@
 ---
-title: Pourquoi l'Agile ça concerne aussi les dèvs
-subtitle: Au-delà des idées reçues et des buzzwords
+title: "Recentrer l'Agile sur les devs : l'Artisanat Logiciel"
+subtitle: Une approche historique, au-delà des idées reçues et des buzzwords
 keywords: agile, craft, dev
 author: Julien LENORMAND - Kaizen Solutions
 lang: fr
 ---
 
+<div class="notes">
+il y aura du temps à la fin pour les questions, j'y tiens<br/>
+je peux vous envoyer mes slides si vous me le demandez<br/>
+je suis très content d'être là<br/>
+je vais être détendu, bien respirer, et passer un bon moment<br/>
+---
+</div>
+
+
+
+![](Slide Sponsors 2023.pptx.png)
+
+<!--
+"Agile", un mot galvaudé, synonyme de "bullshit" ?
+On pourrait être tenté de laisser ça aux coaches, PO, PM, managers de projet,
+business analysts et autres animaux exotiques. En tant que dev, ce qui nous
+concerne, c'est seulement le code, les bugs, Git et les tests ?
+Nous voudrions vous montrer que non. En retraçant l'histoire de notre discipline
+depuis 50 ans (génie logiciel, XP, ...), en présentant en détail le manifeste
+Agile (ses valeurs, principes et auteurs), en examinant les dérives que cela a
+engendré (Faux Agile, course à la certification, ...), et les réponses qui y
+ont été apportées (Craft et autres), nous remettrons les devs au centre du
+débat. Nous parlerons aussi de notre ressenti personnels de l'importance qu'ont
+l'Agile et le Craft dans notre profession, et de comment nous voyons leur
+évolution.
+-->
+
 # Petit sondage pour commencer { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
 
-# Qui a une vision négative de l' "Agile" ?
+<div class="notes">
+Basé sur mon expérience à Agile Grenoble<br/>
+et ça tombe bien, mon créneau aujourd'hui est en fin de journée<br/>
+---
+</div>
+
+# Qui est un "codeur" dans la salle ?
 
 ![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
 
-
-# Qui a déjà vu un projet couler ?
-
-<div class="notes">
-budget, deadline, bugs, features promises non délivrées, motivation, ...
-</div>
+# Qui a assisté à une conf qui parlait de code aujourd'hui ?
 
 ![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
 
-# Qui a déjà vu un projet parfait ?
-
-<div class="notes">
-budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
-</div>
+# Qui pense que l'Agile ne parle pas assez de code ?
 
 ![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
 
@@ -36,9 +60,9 @@ budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas
 > - bras droits
 
 <div class="notes">
-pas assez de personnes debout<br/>
-trop de bras gauches<br/>
-pas assez de bras droits<br/>
+peu de personnes debout<br/>
+pas assez de bras gauches<br/>
+peu de bras droits<br/>
 </div>
 
 # Solution ?
@@ -53,17 +77,28 @@ pas assez de bras droits<br/>
 on skip
 </div>
 
-# 1968 : le triangle d'or de la gestion de projet
+# 1968 : le triangle d'or/de fer de la gestion de projet
 
-![](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
+![triangle de la gestion de projet](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
 
-# 1975 : les jours-hommes
+# 1968 : naissance du Génie Logiciel (SE'68)
+
+> Par rapport à d’autres domaines, la spécificité du génie logiciel tient
+> beaucoup au caractère immatériel des objets produits, qui résultent d’une
+> construction intellectuelle. Deux conséquences en découlent : d’une part, le
+> caractère malléable du produit, qui retentit sur ses modalités de production
+> et d’évolution, et d’autre part, l’importance déterminante des facteurs
+> humains.
+
+- [interstices.info - La naissance du génie logiciel](https://interstices.info/la-naissance-du-genie-logiciel/)
 
 <div class="notes">
-les projets grossissent, les attentes aussi<br/>
-manque de structuration et de formation<br/>
-out of the tar pit (2006)<br/>
+le modèle Waterfall de Winston W Royce a été mal compris, il y a des cycles dedans<br/>
+traduction<br/>
+---
 </div>
+
+# 1975 : les jours-hommes
 
 . . .
 
@@ -75,7 +110,8 @@ out of the tar pit (2006)<br/>
 
 <div class="notes">
 Fred Brooks<br/>
-The Mythical Man-Month
+The Mythical Man-Month<br/>
+---
 </div>
 
 . . .
@@ -86,12 +122,27 @@ The Mythical Man-Month
 
 :::
 
+<div class="notes">
+OS 360, 1M lignes<br/>
+développeur englués<br/>
+plan to throw one away<br/>
+out of the tar pit (2006)<br/>
+début de la crise du logiciel<br/>
+---
+</div>
+
 # 1986 : la "découverte" de la complexité
 
 <div class="notes">
+marasme<br/>
 l'industrie continue de chercher des solutions pour réussir les projets<br/>
-hacks (films), accidents (Therac-25)<br/>
-1985 : The Standish Group commence à compiler des statistiques affolantes dans son "chaos report"<br/>
+The Standish Group commence à compiler des statistiques affolantes dans son "chaos report"<br/>
+- 16% réussis<br/>
+- 53% mitigés<br/>
+- 31% annulés<br/>
+manque de structuration et de formation : crise du logiciel<br/>
+hacks (films), accidents mortels (Therac-25 en 85) ou cyber (film Wargames en 83)<br/>
+---
 </div>
 
 . . .
@@ -105,6 +156,7 @@ hacks (films), accidents (Therac-25)<br/>
 <div class="notes">
 Fred Brooks<br/>
 No Silver Bullet<br/>
+---
 </div>
 
 . . .
@@ -116,22 +168,36 @@ No Silver Bullet<br/>
 :::
 
 <div class="notes">
+silver bullets : "solutions miracles", 10x<br/>
+- programmation structurée puis orientée-objet, language haut niveau (Ada, ...)<br/>
+- modélisation (UML)<br/>
+- discipline individuelle<br/>
+- méthodes formelles<br/>
+- méthodologies (CMM)<br/>
+- professionnalisme<br/>
 différence essentielle/accidentelle<br/>
 les outils gèrent l'accidentelle<br/>
 s'adapter pour l'essentielle, itératif<br/>
+loi d'Amdahl sur la réduction de l'accidentel versus essentiel<br/>
 le logiciel est une industrie un peu à part :<br/>
 - sa nature malléable est à double tranchant, on se permet de changer les requirements d'un projet<br/>
 - et on ne sait pas comment le développer, on ne partage pas assez nos expériences et techniques<br/>
+gains de productivité software ridicules face à la loi de Moore<br/>
+- entre +100% et +59%/an selon l'optimisme de la loi de Moore (x2 en 1,5 an)<br/>
+- plutôt +6%/an pour le software (x10 en 40 ans possible)<br/>
+prix Turing en 99<br/>
+---
 </div>
 
 # 1990~99 : les méthodes "légères"
 
 . . .
 
-![Kent Beck](Kent_Beck_1.jpg){ style="height: 200px;" }
+![](Kent_Beck_1.jpg){ style="height: 200px;" }
 
 <div class="notes">
-effervescence des méthodes pour replacer Waterfall
+Kent Beck<br/>
+effervescence des méthodes pour replacer Waterfall<br/>
 </div>
 
 . . .
@@ -196,7 +262,7 @@ je les ai reformulés<br/>
 > - simplicité pour éviter le gâchis
 > - auto-organisation
 > - auto-amélioration
-> -  
+> - respect
 
 :::
 
@@ -240,6 +306,7 @@ pas "clé en main"<br/>
 demande de vraiment changer des choses<br/>
 je voulais faire un talk : 15 fausses pratiques Agile<br/>
 "le développement de logiciels Agile-du-cul"<br/>
+---
 </div>
 
 . . .
@@ -251,17 +318,34 @@ je voulais faire un talk : 15 fausses pratiques Agile<br/>
 :::
 
 <div class="notes">
+foireux, torché, ni fait ni à faire<br/>
 on préfère un logiciel qui fonctionne plutôt que de la doc, mais faut que la doc soit complète quand même !<br/>
 les humains et leurs interactions plutôt que les outils et les process, mais tant que les outils sont bien utilisés pour suivre process à la lettre !<br/>
 </div>
 
 <div class="notes">
 "Agile Industrial Complex" - Allen Holub<br/>
+"Scrum c'est éclaté au sol"<br/>
+Zombie Scrum, FARCE : fainéantise, arrogance, résistance, contrôle, errance<br/>
+Agile is dead<br/>
 fake Agile, no true scotsman<br/>
-dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
+---
 </div>
 
 # No true Scotsman { data-background-image="lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" }
+
+<div class="notes">
+sophisme<br/>
+"personne ne fait Scrum by the book"<br/>
+"y'a le bon et le mauvais scrum"<br/>
+fake Agile, no true scotsman<br/>
+"scrum de loin, loin d'être scrum"<br/>
+dévoiement, dénaturement : cargo-cult, Agile-washing, red flag, mauvaise qualité, forcé/imposé, incompatible avec la culture/projet<br/>
+conférence "Arrêtons Scrum, ça ne marche pas" de Jean-Christophe Pages<br/>
+anecdote : sur une mission, j'ai décroché mon poster Agile du mur<br/>
+personne a lu le Scrum Guide, alors que le PDF fait 15 pages (<30 minutes)<br/>
+---
+</div>
 
 # 2009 : une descendance de l'Agile { data-background-image="birth_prep Markus Spiske Unsplash.png" }
 
@@ -337,7 +421,7 @@ réciproque : engagement utiles et atteignables => motivation à les atteindre, 
 
 # Implication
 
-> - Taylorisme
+> - Taylorisme et [Théorie X de McGregor](https://fr.wikipedia.org/wiki/Th%C3%A9orie_X_et_th%C3%A9orie_Y)
 > - Devenir partie-prenante
 > - Accompagner le changement
 > - Être serein
@@ -345,12 +429,25 @@ réciproque : engagement utiles et atteignables => motivation à les atteindre, 
 > - Être fier
 
 <div class="notes">
-sérénité
+Théorie X :<br/>
+- les gens n'ont pas envie, il faut les y contraindre<br/>
+- les gens veulent être micro-managés et ne pas avoir de responsabilités<br/>
+- les gens sont cons<br/>
+---
+</div>
+
+<div class="notes">
+sérénité<br/>
+Management 3.0<br/>
+démultiplicateur d'impact<br/>
+pas d'engagement sans liberté de décider<br/>
+humanisme des valeurs<br/>
+---
 </div>
 
 # Sondage final { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
 
-Qui va reconsidérer son avis sur l'Agile ?
+Qui va reconsidérer  ?
 
 <div class="notes">
 eh bien voilà plein de ressources !
@@ -358,21 +455,56 @@ eh bien voilà plein de ressources !
 
 # Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
 
---------------
+# Plein d'options
 
-> - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/)
+> - Professionnels : collègues directs ou indirects, anciens collègues, communauté de pratiques, clubs en entreprise
+> - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/), [Kaizen Tech Week](https://kaizen-solutions.net/kaizen-insights/tech-week/tech-week-2023/)
 > - Meetups :
 >   - Technos : [Low-Code No-Code](https://www.meetup.com/groupe-meetup-no-code-grenoble/), [Java User Group (JUG)](https://www.meetup.com/AlpesJUG/), [Webdev](https://www.meetup.com/grenoble-web-development-meetup-group/), [Python](https://www.meetup.com/groupe-dutilisateurs-python-grenoble/)
 >   - Agile : [CARA](https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/), [CARA Beer](https://www.meetup.com/CARA-Beer/)
->   - Craft : [Alpes Craft](https://www.meetup.com/alpescraft/), [Alpes Craft coding dojos](https://www.meetup.com/alpescraft-coding-dojos/), [Software Crafting](https://www.meetup.com/Software-Craftsmanship-Grenoble/)
->   - Autres : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/)
-> - Autres villes : Lyon, Genève, ...
+>   - Craft : [Alpes Craft coding dojos](https://www.meetup.com/alpescraft-coding-dojos/), [Software Crafting](https://www.meetup.com/Software-Craftsmanship-Grenoble/)
+>   - Autres : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/), [Data science](https://www.meetup.com/grenoble-data-science/)
+> - Forums Ouverts
+> - Autres villes
+> - Livres
+> - Podcasts : PunkinDev, [Artisan Développeur](https://artisandeveloppeur.fr/podcast/), [Axopen](https://www.axopen.com/podcast/), [If This Then Dev](https://www.youtube.com/@ifthisthendev), ...
+> - Calendriers de l'avant : [Agile](https://agile.christmas/), [Craft](https://github.com/advent-of-craft/advent-of-craft/releases), [Algo](https://adventofcode.com/)
+
+<div class="notes">
+hier meetup sur le DDD, ce midi un coding dojo, ce soir un meetup sur les données de monitoring<br/>
+</div>
+
+# Pistes à creuser
+
+> * se faire du feedback, partager
+> * 5 valeurs Scrum : engagement, courage, focus, ouverture, respect
+> * eXtreme Programming
+> * Accelerate
+> * Team Topologies
+> * Leadership Agile
+> * signer le Manifeste Craft
+> * Liberating Structures ?
+> * Management 3.0 ?
+> * Evidence-based Management ?
+> * faire preuve d'extravagance ?
+> * Agilité Radicale (Claude Aubry) ?
+
+<div class="notes">
+eXtreme est + centré sur le travail de dèv<br/>
+</div>
 
 # Sources biblio { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
 
+* [Agile Manifesto](https://agilemanifesto.org/)
+* [Manifesto for software Craftmanship](http://manifesto.softwarecraftsmanship.org/)
 * [History of software engineering](https://en.wikipedia.org/wiki/History_of_software_engineering)
 * [The Principles of Craftsmanship](https://blog.cleancoder.com/uncle-bob/2013/02/10/ThePrinciplesOfCraftsmanship.html)
 * [History: The Agile Manifesto](https://agilemanifesto.org/history.html)
+* [#177 IFTTD/ Craft /Cyrille Martraire](https://www.youtube.com/watch?v=X3VTNi1wAEc)
+* [Claude Aubry : De l'aube au crépuscule de l'agilité](https://claudeaubry.fr/post/2022/crepuscule-agile/)
+* [ATM 2023 - "Arrêtons Scrum, ça ne marche pas !", Jean-Christophe Pagès](https://www.youtube.com/watch?v=RVUkNW-6Czc)
+* [Out of the Tar Pit](https://www.semanticscholar.org/paper/Out-of-the-Tar-Pit-Moseley-Marks/41dc590506528e9f9d7650c235b718014836a39d)
+* [Wikipedia - Software Crisis](https://en.wikipedia.org/wiki/Software_crisis)
 
 # Crédits photos { data-background-image="charlesdeluvio-DkkVU4N1zZw-unsplash.jpg" }
 
@@ -400,7 +532,7 @@ eh bien voilà plein de ressources !
 * Screenshot of [manifesto.softwarecraftsmanship.org](http://manifesto.softwarecraftsmanship.org/)
 * Photo by <a href="https://unsplash.com/@matthewosborn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matthew Osborn</a> on <a href="https://unsplash.com/photos/wMRIcT86SWU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@nadir_syzygy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nadir sYzYgY</a> on <a href="https://unsplash.com/photos/den6gTowZKs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-
+* Photo by <a href="https://unsplash.com/@jediahowen?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Jed Owen</a> on <a href="https://unsplash.com/photos/man-in-white-shirt-planting-at-daytime-1JgUGDdcWnM?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 
 # { .blank data-background-image="theme/image page de fin.jpg" }
 
@@ -413,3 +545,8 @@ Responsable du Pôle Software
 julien.lenormand@kaizen-solutions.net
 
 :::
+
+# Chaos Report
+
+![Standish Chaos Report 2021](agile-vs-waterfall-charts_0021.jpg){ style="height: 550px;" }
+
