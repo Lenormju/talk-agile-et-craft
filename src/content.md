@@ -6,50 +6,17 @@ author: Julien LENORMAND - Kaizen Solutions
 lang: fr
 ---
 
-<div class="notes">
-il y aura du temps à la fin pour les questions, j'y tiens<br/>
-je peux vous envoyer mes slides si vous me le demandez<br/>
-je suis très content d'être là<br/>
-je vais être détendu, bien respirer, et passer un bon moment<br/>
----
-</div>
-
-
-
-![](Slide Sponsors 2023.pptx.png)
-
-<!--
-"Agile", un mot galvaudé, synonyme de "bullshit" ?
-On pourrait être tenté de laisser ça aux coaches, PO, PM, managers de projet,
-business analysts et autres animaux exotiques. En tant que dev, ce qui nous
-concerne, c'est seulement le code, les bugs, Git et les tests ?
-Nous voudrions vous montrer que non. En retraçant l'histoire de notre discipline
-depuis 50 ans (génie logiciel, XP, ...), en présentant en détail le manifeste
-Agile (ses valeurs, principes et auteurs), en examinant les dérives que cela a
-engendré (Faux Agile, course à la certification, ...), et les réponses qui y
-ont été apportées (Craft et autres), nous remettrons les devs au centre du
-débat. Nous parlerons aussi de notre ressenti personnels de l'importance qu'ont
-l'Agile et le Craft dans notre profession, et de comment nous voyons leur
-évolution.
--->
-
 # Petit sondage pour commencer { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
-
-<div class="notes">
-Basé sur mon expérience à Agile Grenoble<br/>
-et ça tombe bien, mon créneau aujourd'hui est en fin de journée<br/>
----
-</div>
 
 # Qui est un "codeur" dans la salle ?
 
 ![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
 
-# Qui a assisté à une conf qui parlait de code aujourd'hui ?
+# Qui connait l'Agile ?
 
 ![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
 
-# Qui pense que l'Agile ne parle pas assez de code ?
+# Qui connait l'Artisanat Logiciel ?
 
 ![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
 
@@ -60,14 +27,29 @@ et ça tombe bien, mon créneau aujourd'hui est en fin de journée<br/>
 > - bras droits
 
 <div class="notes">
-peu de personnes debout<br/>
-pas assez de bras gauches<br/>
-peu de bras droits<br/>
 </div>
 
-# Solution ?
+# Qui suis-je ?
 
-![Être Agile !](petr-ruzicka-Pg7_TlRk55s-unsplash.jpg){ style="height: 450px;" }
+Julien LENORMAND
+
+"Ingénieur informatique, artisanat + qualité logicielle" - LinkedIn
+
+Dev (Python, DevOps)
+
+Speaker
+
+# Plan
+
+> * Historique
+> * Agile
+> * Artisanat Logiciel
+> * Valeurs humaines
+> * Discussion Libre
+
+# Agile
+
+![](petr-ruzicka-Pg7_TlRk55s-unsplash.jpg){ style="height: 450px;" }
 
 # D'où ça vient tout ce bazar ?? { data-background-image="julien-tromeur-gzo9NbuFxkk-unsplash.jpg" }
 
@@ -79,7 +61,7 @@ on skip
 
 # 1968 : le triangle d'or/de fer de la gestion de projet
 
-![triangle de la gestion de projet](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
+![](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
 
 # 1968 : naissance du Génie Logiciel (SE'68)
 
@@ -217,7 +199,7 @@ keynote d'Alpes Craft 2023<br/>
 
 ::: { .right }
 
-![1996 : SCRUM (v1.5?)](Body-Image-2.png){ style="height: 350px;" }
+![1995 : SCRUM (v1.5?)](Body-Image-2.png){ style="height: 350px;" }
 
 :::
 
@@ -226,11 +208,45 @@ d'autres méthodes : RAD, Crystal, Lean, ...<br/>
 pull versus Push, queueing theory, ...<br/>
 </div>
 
+# Méthode Scrum
+
+> * [Scrum Guide 2020](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf) (15 pages)
+> * Scrum Team = PO + SM + "équipe de réalisation" (pluridisciplinaire, suffisante, autogérée)
+>   * stakeholders
+> * intelligence collective, empirisme et Lean
+> * 3 piliers : transparence, inspection, adaptation
+> * 5 valeurs : engagement, focus, ouverture, respect et courage
+> * 4 évènements des "sprints" : planning, daily, review, retro
+> * 3 artefacts : sprint backlog, product backlog, incrément de valeur
+> * certifications
+
+# Méthode scrum (en image)
+
+![](agile scrum.jpg){ style="height: 600px;" }
+
+# Méthode eXtreme Programming
+
+> * "the only constant is change"
+> * gestion du risque
+> * petite équipe (<12), inclut les non-tech
+> * testabilité
+> * quelques [règles](http://www.extremeprogramming.org/rules.html) :
+>   * planning, managing, designing, coding, testing
+> * valeurs : simplicité, communication, feedback, respect, courage
+
+<div class="notes">
+eXtreme est + centré sur le travail de dèv<br/>
+</div>
+
+# Méthode eXtreme Programming (en image)
+
+![](Extreme_Programming.svg.png){ style="height: 600px;" }
+
 # 2001 : la naissance de l'Agile { data-background-image="roger-chapman-jAOaFkCwwg0-unsplash.jpg" }
 
-# Le Manifeste
+# Le Manifeste Agile
 
-![The Agile Manifesto](Manifeste Agile.png){ style="height: 550px;" }
+![](Manifeste Agile.png){ style="height: 600px;" }
 
 <div class="notes">
 4 valeurs<br/>
@@ -275,13 +291,14 @@ confiance, respect<br/>
 
 <div class="notes">
 17 influenceurs "thought leaders" :<br/>
-Kent Beck : XP<br/>
-Alistair Cockburn : Hexagonal (2005)<br/>
-Ward : XP, c2, Fit, "technical debt"<br/>
-Martin Fowler : dependency injection, books : Refactoring, PoEAA<br/>
-Andrew Hunt : Pragmatic + Dave Thomas<br/>
-Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
-...<br/>
+- Kent Beck : XP<br/>
+- Alistair Cockburn : Crystal, Hexagonal Architecture (2005), Coeur de l'Agilité (2015)<br/>
+- Ward : XP, c2, Fit, "technical debt"<br/>
+- Martin Fowler : dependency injection, architecture, UML, books : Refactoring, PoEAA<br/>
+- Andrew Hunt : Pragmatic + Dave Thomas<br/>
+- Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
+- Ron Jeffries : XP avec Kent Beck
+- ...<br/>
 </div>
 
 ![](Signataires Manifeste Agile.png){ style="height: 600px;" }
@@ -355,7 +372,7 @@ personne a lu le Scrum Guide, alors que le PDF fait 15 pages (<30 minutes)<br/>
 
 # Le Manifeste de l'Artisanat Logiciel
 
-![The Software Craft Manifesto](Craft Manifesto.png){ style="height: 550px;" }
+![](Craft Manifesto.png){ style="height: 550px;" }
 
 <div class="notes">
 4 valeurs<br/>
@@ -447,7 +464,7 @@ humanisme des valeurs<br/>
 
 # Sondage final { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
 
-Qui va reconsidérer  ?
+Qui situe un peu mieux ces notions ?
 
 <div class="notes">
 eh bien voilà plein de ressources !
@@ -464,34 +481,39 @@ eh bien voilà plein de ressources !
 >   - Agile : [CARA](https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/), [CARA Beer](https://www.meetup.com/CARA-Beer/)
 >   - Craft : [Alpes Craft coding dojos](https://www.meetup.com/alpescraft-coding-dojos/), [Software Crafting](https://www.meetup.com/Software-Craftsmanship-Grenoble/)
 >   - Autres : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/), [Data science](https://www.meetup.com/grenoble-data-science/)
-> - Forums Ouverts
-> - Autres villes
+> - Forums Ouverts (Agile Grenoble, Alpes Craft, ...)
+> - Autres villes (et online ...)
 > - Livres
 > - Podcasts : PunkinDev, [Artisan Développeur](https://artisandeveloppeur.fr/podcast/), [Axopen](https://www.axopen.com/podcast/), [If This Then Dev](https://www.youtube.com/@ifthisthendev), ...
 > - Calendriers de l'avant : [Agile](https://agile.christmas/), [Craft](https://github.com/advent-of-craft/advent-of-craft/releases), [Algo](https://adventofcode.com/)
 
 <div class="notes">
-hier meetup sur le DDD, ce midi un coding dojo, ce soir un meetup sur les données de monitoring<br/>
+demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA port-Agile Grenoble aussi<br/>
 </div>
 
-# Pistes à creuser
+# Comment bien commencer de façon Agile ?
 
-> * se faire du feedback, partager
-> * 5 valeurs Scrum : engagement, courage, focus, ouverture, respect
-> * formation continue, lead technique
-> * eXtreme Programming
-> * Accelerate
-> * Team Topologies
-> * Leadership Agile
-> * Liberating Structures ?
-> * Management 3.0 ?
-> * Evidence-based Management ?
-> * faire preuve d'exubérance ?
-> * Agilité Radicale (Claude Aubry) ?
+> * mentalité "école" versus "entreprise"
+> * collaboration
+> * onboarding et acculturation
+> * communication humaine, gestion de projets humains, convivialité
+> * des fois tout va bien, des fois tout va mal
+> * faire et demander du feedback, partager
+> * ...
 
-<div class="notes">
-eXtreme est + centré sur le travail de dèv<br/>
-</div>
+# Comment bien commencer de façon Craft ?
+
+> * worse is better, le mieux est l'ennemi du bien, esprit Agile : petits pas, un à la fois
+> * Definition of Done (DoD)
+> * écrire des tests automatisés
+>   * mécompréhension du TDD : TDDD (design testable), co-développement
+> * CI/CD, linters
+> * écrire de la documentation
+> * [La qualité logicielle à la NASA](https://www.fastcompany.com/28121/they-write-right-stuff)
+> * DevOps
+> * maîtriser ses outils
+> * formation continue
+> * ...
 
 # Sources biblio { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
 
@@ -540,7 +562,7 @@ eXtreme est + centré sur le travail de dèv<br/>
 
 Julien LENORMAND
 
-Responsable du Pôle Software
+Dev
 
 julien.lenormand@kaizen-solutions.net
 
@@ -548,12 +570,8 @@ julien.lenormand@kaizen-solutions.net
 
 # ROTI
 
-[https://roti.express/r/atam2023-34](https://roti.express/r/atam2023-34)
+TODO
 
-![https://roti.express/r/atam2023-34](qrcode.png){ style="height: 550px;" }
-
-
-# Bonus : Chaos Report
+# Chaos Report (et zététique)
 
 ![Standish Chaos Report 2021](agile-vs-waterfall-charts_0021.jpg){ style="height: 500px;" }
-
