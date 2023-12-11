@@ -478,15 +478,15 @@ hier meetup sur le DDD, ce midi un coding dojo, ce soir un meetup sur les donné
 
 > * se faire du feedback, partager
 > * 5 valeurs Scrum : engagement, courage, focus, ouverture, respect
+> * formation continue, lead technique
 > * eXtreme Programming
 > * Accelerate
 > * Team Topologies
 > * Leadership Agile
-> * signer le Manifeste Craft
 > * Liberating Structures ?
 > * Management 3.0 ?
 > * Evidence-based Management ?
-> * faire preuve d'extravagance ?
+> * faire preuve d'exubérance ?
 > * Agilité Radicale (Claude Aubry) ?
 
 <div class="notes">
@@ -546,7 +546,14 @@ julien.lenormand@kaizen-solutions.net
 
 :::
 
-# Chaos Report
+# ROTI
 
-![Standish Chaos Report 2021](agile-vs-waterfall-charts_0021.jpg){ style="height: 550px;" }
+[https://roti.express/r/atam2023-34](https://roti.express/r/atam2023-34)
+
+![https://roti.express/r/atam2023-34](qrcode.png){ style="height: 550px;" }
+
+
+# Bonus : Chaos Report
+
+![Standish Chaos Report 2021](agile-vs-waterfall-charts_0021.jpg){ style="height: 500px;" }
 
