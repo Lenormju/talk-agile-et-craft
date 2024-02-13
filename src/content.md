@@ -6,29 +6,6 @@ author: Julien LENORMAND - Kaizen Solutions
 lang: fr
 ---
 
-# Petit sondage pour commencer { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
-
-# Qui est un "codeur" dans la salle ?
-
-![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
-
-# Qui connait l'Agile ?
-
-![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
-
-# Qui connait l'Artisanat Logiciel ?
-
-![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
-
-# Constat
-
-> - debout
-> - bras gauches
-> - bras droits
-
-<div class="notes">
-</div>
-
 # Qui suis-je ?
 
 Julien LENORMAND
@@ -45,7 +22,6 @@ Speaker
 > * Agile
 > * Artisanat Logiciel
 > * Valeurs humaines
-> * Discussion Libre
 
 # Agile
 
@@ -220,7 +196,7 @@ pull versus Push, queueing theory, ...<br/>
 > * 3 artefacts : sprint backlog, product backlog, incrément de valeur
 > * certifications
 
-# Méthode scrum (en image)
+# Méthode Scrum (en image)
 
 ![](agile scrum.jpg){ style="height: 600px;" }
 
@@ -462,14 +438,6 @@ humanisme des valeurs<br/>
 ---
 </div>
 
-# Sondage final { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
-
-Qui situe un peu mieux ces notions ?
-
-<div class="notes">
-eh bien voilà plein de ressources !
-</div>
-
 # Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
 
 # Plein d'options
@@ -490,30 +458,6 @@ eh bien voilà plein de ressources !
 <div class="notes">
 demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA port-Agile Grenoble aussi<br/>
 </div>
-
-# Comment bien commencer de façon Agile ?
-
-> * mentalité "école" versus "entreprise"
-> * collaboration
-> * onboarding et acculturation
-> * communication humaine, gestion de projets humains, convivialité
-> * des fois tout va bien, des fois tout va mal
-> * faire et demander du feedback, partager
-> * ...
-
-# Comment bien commencer de façon Craft ?
-
-> * worse is better, le mieux est l'ennemi du bien, esprit Agile : petits pas, un à la fois
-> * Definition of Done (DoD)
-> * écrire des tests automatisés
->   * mécompréhension du TDD : TDDD (design testable), co-développement
-> * CI/CD, linters
-> * écrire de la documentation
-> * [La qualité logicielle à la NASA](https://www.fastcompany.com/28121/they-write-right-stuff)
-> * DevOps
-> * maîtriser ses outils
-> * formation continue
-> * ...
 
 # Sources biblio { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
 
@@ -567,10 +511,6 @@ Dev
 julien.lenormand@kaizen-solutions.net
 
 :::
-
-# ROTI
-
-TODO
 
 # Chaos Report (et zététique)
 
