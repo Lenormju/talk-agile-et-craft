@@ -6,6 +6,8 @@ author: Julien LENORMAND - Kaizen Solutions
 lang: fr
 ---
 
+# { .blank data-background-image="SlideSponsorV2.png" }
+
 # Deux mondes qui se confrontent { data-background-image="bernd-dittrich-yaZVRR6X2_8-unsplash.jpg" }
 
 Agile ne signifie pas la même chose selon à qui on en parle.
@@ -183,7 +185,7 @@ effervescence des méthodes pour replacer Waterfall<br/>
 
 ::: { .left }
 
-![1999 : Extreme Programming](Extreme_Programming.svg.png){ style="height: 350px;" }
+![1999 : eXtreme Programming](Extreme_Programming.svg.png){ style="height: 350px;" }
 
 :::
 
@@ -319,8 +321,6 @@ mais tout ne s'est pas passé comme espéré<br/>
 manifeste trop vague<br/>
 pas "clé en main"<br/>
 demande de vraiment changer des choses<br/>
-je voulais faire un talk : 15 fausses pratiques Agile<br/>
-"le développement de logiciels Agile-du-cul"<br/>
 ---
 </div>
 
@@ -329,10 +329,6 @@ je voulais faire un talk : 15 fausses pratiques Agile<br/>
 ::: { .right }
 
 ![Le Manifeste foireux](Manifesto Half-Arsed.png){ style="height: 450px;" }
-
-. . .
-
-[The Management Principles](https://matthiasorgler.com/download/the-manifesto-most-organizations-live-by/)
 
 :::
 
