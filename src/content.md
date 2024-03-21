@@ -4,6 +4,7 @@ subtitle: Une approche historique, au-delà des idées reçues et des buzzwords
 keywords: agile, craft, dev
 author: Julien LENORMAND - Kaizen Solutions
 lang: fr
+navigationMode: linear
 ---
 
 # { .blank data-background-image="SlideSponsorV2.png" }
@@ -564,7 +565,17 @@ julien.lenormand@kaizen-solutions.net
 
 # Jouons ensemble !
 
-![bingo bullshit agile](jean-christophe pagès - bingo bullshit agile.jpg){ style="height: 500px;" }
+::: { .left }
+
+![ROTI de Piaf](CJ23-Niort-Julien Lenormand.png){ style="height: 450px;" }
+
+:::
+
+::: { .right }
+
+![bingo bullshit agile](jean-christophe pagès - bingo bullshit agile.jpg){ style="height: 600px;" }
+
+:::
 
 # Chaos Report (et zététique)
 
