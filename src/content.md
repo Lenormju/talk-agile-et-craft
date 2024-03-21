@@ -1,22 +1,43 @@
 ---
-title: "Recentrer l'Agile sur les devs : l'Artisanat Logiciel"
+title: "Comment l'Agilité a été volée aux devs"
 subtitle: Une approche historique, au-delà des idées reçues et des buzzwords
 keywords: agile, craft, dev
 author: Julien LENORMAND - Kaizen Solutions
 lang: fr
 ---
 
-# Qui suis-je ?
+# Deux mondes qui se confrontent { data-background-image="bernd-dittrich-yaZVRR6X2_8-unsplash.jpg" }
+
+Agile ne signifie pas la même chose selon à qui on en parle.
+
+<div class="notes">
+"Agile", un mot galvaudé, synonyme de "bullshit" ?
+En tant que dev, on pourrait être tenté de laisser ça aux coaches, PO, PM, managers de projet, business analysts et autres animaux exotiques. Ce qui nous concerne, c'est seulement le code, les bugs, Git et les tests ?
+Je voudrais vous montrer que non.
+
+En retraçant l'histoire de notre discipline depuis 50 ans (génie logiciel, XP, ...), en présentant en détail le manifeste Agile (ses valeurs, principes et auteurs), en examinant les dérives que cela a engendré (Faux Agile, course à la certification, ...), et les réponses qui y ont été apportées (Craft et autres), je remettrai les devs au centre du débat.
+Je vous partegrai aussi mon ressenti personnel de l'importance qu'ont l'Agile et le Craft dans notre profession, et de comment je vois leur évolution.
+</div>
+
+## Qui est coach dans la salle ?
+
+![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
+
+## Qui est dèv dans la salle ?
+
+![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
+
+## Qui suis-je ?
 
 Julien LENORMAND
-
-"Ingénieur informatique, artisanat + qualité logicielle" - LinkedIn
 
 Dev (Python, DevOps)
 
 Speaker
 
-# Plan
+Employé et sponsorisé par Kaizen Solutions
+
+## Plan
 
 > * Historique
 > * Agile
@@ -29,17 +50,17 @@ Speaker
 
 # D'où ça vient tout ce bazar ?? { data-background-image="julien-tromeur-gzo9NbuFxkk-unsplash.jpg" }
 
-# Les années 50 et 60 { data-background-image="diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" }
+## Les années 50 et 60 { data-background-image="diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" }
 
 <div class="notes">
 on skip
 </div>
 
-# 1968 : le triangle d'or/de fer de la gestion de projet
+## 1968 : le triangle d'or/de fer de la gestion de projet
 
 ![](ProjM_costtriangle_856_FR.jpg){ style="height: 550px;" }
 
-# 1968 : naissance du Génie Logiciel (SE'68)
+## 1968 : naissance du Génie Logiciel (SE'68)
 
 > Par rapport à d’autres domaines, la spécificité du génie logiciel tient
 > beaucoup au caractère immatériel des objets produits, qui résultent d’une
@@ -56,7 +77,7 @@ traduction<br/>
 ---
 </div>
 
-# 1975 : les jours-hommes
+## 1975 : les jours-hommes
 
 . . .
 
@@ -89,7 +110,7 @@ début de la crise du logiciel<br/>
 ---
 </div>
 
-# 1986 : la "découverte" de la complexité
+## 1986 : la "découverte" de la complexité
 
 <div class="notes">
 marasme<br/>
@@ -147,7 +168,7 @@ prix Turing en 99<br/>
 ---
 </div>
 
-# 1990~99 : les méthodes "légères"
+## 1990~99 : les méthodes "légères"
 
 . . .
 
@@ -184,7 +205,7 @@ d'autres méthodes : RAD, Crystal, Lean, ...<br/>
 pull versus Push, queueing theory, ...<br/>
 </div>
 
-# Méthode Scrum
+## Méthode Scrum
 
 > * [Scrum Guide 2020](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf) (15 pages)
 > * Scrum Team = PO + SM + "équipe de réalisation" (pluridisciplinaire, suffisante, autogérée)
@@ -196,11 +217,11 @@ pull versus Push, queueing theory, ...<br/>
 > * 3 artefacts : sprint backlog, product backlog, incrément de valeur
 > * certifications
 
-# Méthode Scrum (en image)
+## Méthode Scrum (en image)
 
 ![](agile scrum.jpg){ style="height: 600px;" }
 
-# Méthode eXtreme Programming
+## Méthode eXtreme Programming
 
 > * "the only constant is change"
 > * gestion du risque
@@ -214,13 +235,13 @@ pull versus Push, queueing theory, ...<br/>
 eXtreme est + centré sur le travail de dèv<br/>
 </div>
 
-# Méthode eXtreme Programming (en image)
+## Méthode eXtreme Programming (en image)
 
 ![](Extreme_Programming.svg.png){ style="height: 600px;" }
 
 # 2001 : la naissance de l'Agile { data-background-image="roger-chapman-jAOaFkCwwg0-unsplash.jpg" }
 
-# Le Manifeste Agile
+## Le Manifeste Agile
 
 ![](Manifeste Agile.png){ style="height: 600px;" }
 
@@ -229,7 +250,7 @@ eXtreme est + centré sur le travail de dèv<br/>
 insister sur l'empirisme "nous avons trouvé" et le partage<br/>
 </div>
 
-# Les 12 principes
+## Les 12 principes
 
 <div class="notes">
 qui parlent du boulot de dèv<br/>
@@ -263,7 +284,7 @@ je les ai reformulés<br/>
 confiance, respect<br/>
 </div>
 
-# Les signataires
+## Les signataires
 
 <div class="notes">
 17 influenceurs "thought leaders" :<br/>
@@ -275,6 +296,7 @@ confiance, respect<br/>
 - Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
 - Ron Jeffries : XP avec Kent Beck
 - ...<br/>
+TODO<br/>
 </div>
 
 ![](Signataires Manifeste Agile.png){ style="height: 600px;" }
@@ -306,7 +328,11 @@ je voulais faire un talk : 15 fausses pratiques Agile<br/>
 
 ::: { .right }
 
-![Le Manifeste Agile-du-cul](Manifesto Half-Arsed.png){ style="height: 450px;" }
+![Le Manifeste foireux](Manifesto Half-Arsed.png){ style="height: 450px;" }
+
+. . .
+
+[The Management Principles](https://matthiasorgler.com/download/the-manifesto-most-organizations-live-by/)
 
 :::
 
@@ -314,6 +340,8 @@ je voulais faire un talk : 15 fausses pratiques Agile<br/>
 foireux, torché, ni fait ni à faire<br/>
 on préfère un logiciel qui fonctionne plutôt que de la doc, mais faut que la doc soit complète quand même !<br/>
 les humains et leurs interactions plutôt que les outils et les process, mais tant que les outils sont bien utilisés pour suivre process à la lettre !<br/>
+trop de coaches, pas assez de réelles transformations<br/>
+---
 </div>
 
 <div class="notes">
@@ -322,6 +350,7 @@ les humains et leurs interactions plutôt que les outils et les process, mais ta
 Zombie Scrum, FARCE : fainéantise, arrogance, résistance, contrôle, errance<br/>
 Agile is dead<br/>
 fake Agile, no true scotsman<br/>
+Anecdote Agile Grenoble forum ouvert : on veut pas de devs
 ---
 </div>
 
@@ -346,7 +375,15 @@ personne a lu le Scrum Guide, alors que le PDF fait 15 pages (<30 minutes)<br/>
 
 * "Craftsmanship over Crap" - Uncle Bob
 
-# Le Manifeste de l'Artisanat Logiciel
+<div class="notes">
+En proposant une 5e valeur au manifeste agile lors d’une keynote en 2008<br/>
+livres : Software Craftsmanship (2001) de Pete McBreen<br/>
+The Software Craftsman (2004) de Sandro Mancuso (et préfacé par Robert C. Martin)<br/>
+« Agile était trop dans le processus et non dans le métier de la programmation lui-même », explique Paul Pagel, alors développeur de logiciels en formation sous Martin.<br/>
+Ils ont décidé de tenir un sommet à Libertyville, dans l'Illinois, pour élaborer leur propre manifeste. En 2009,
+</div>
+
+## Le Manifeste de l'Artisanat Logiciel
 
 ![](Craft Manifesto.png){ style="height: 550px;" }
 
@@ -356,7 +393,7 @@ insister sur la pratique et l'entraide<br/>
 Uncle Bob en a proposé 12 principes<br/>
 </div>
 
-# Les pratiques Craft
+## Les pratiques Craft
 
 > - TDD/baby steps
 > - ATDD/BDD
@@ -374,9 +411,17 @@ vraiment le versant technique des choses<br/>
 basé sur le programme d'Alpes Craft 2023<br/>
 </div>
 
+## Les dérives du Craft
+
+> * sur-qualité ou sur-complexité
+>   * YAGNI
+> * gurus
+>   * [Egoless crafting](https://egolesscrafting.org/)
+> * [Cyrille Martraire - Beyond Craft - Revisiting Our Relationship with Software Craft](https://vimeopro.com/newcrafts/newcrafts/video/842231231)
+
 # Mon avis { data-background-image="nadir-syzygy-den6gTowZKs-unsplash.jpg" }
 
-# Getting sh*t done
+## Getting sh*t done
 
 > - Transparence sur l'avancement
 > - Emphase sur le fait de **terminer**
@@ -387,7 +432,9 @@ basé sur le programme d'Alpes Craft 2023<br/>
 Definition of done<br/>
 </div>
 
-# Responsabilisation et autonomie professionnelle
+## Responsabilisation et autonomie professionnelle
+
+Confiance respect et professionalisme
 
 . . .
 
@@ -412,7 +459,7 @@ Definition of done<br/>
 réciproque : engagement utiles et atteignables => motivation à les atteindre, engagement
 </div>
 
-# Implication
+## Implication
 
 > - Taylorisme et [Théorie X de McGregor](https://fr.wikipedia.org/wiki/Th%C3%A9orie_X_et_th%C3%A9orie_Y)
 > - Devenir partie-prenante
@@ -440,7 +487,7 @@ humanisme des valeurs<br/>
 
 # Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
 
-# Plein d'options
+## Plein d'options
 
 > - Professionnels : collègues directs ou indirects, anciens collègues, communauté de pratiques, clubs en entreprise
 > - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/), [Kaizen Tech Week](https://kaizen-solutions.net/kaizen-insights/tech-week/tech-week-2023/)
@@ -456,8 +503,12 @@ humanisme des valeurs<br/>
 > - Calendriers de l'avant : [Agile](https://agile.christmas/), [Craft](https://github.com/advent-of-craft/advent-of-craft/releases), [Algo](https://adventofcode.com/)
 
 <div class="notes">
-demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA port-Agile Grenoble aussi<br/>
+<br/>
 </div>
+
+# L'agilité, ça peut marcher { data-background-image="jaime-lopes-0RDBOAdnbWM-unsplash.jpg" }
+
+> * Bien sûr.
 
 # Sources biblio { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
 
@@ -471,6 +522,7 @@ demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA po
 * [ATM 2023 - "Arrêtons Scrum, ça ne marche pas !", Jean-Christophe Pagès](https://www.youtube.com/watch?v=RVUkNW-6Czc)
 * [Out of the Tar Pit](https://www.semanticscholar.org/paper/Out-of-the-Tar-Pit-Moseley-Marks/41dc590506528e9f9d7650c235b718014836a39d)
 * [Wikipedia - Software Crisis](https://en.wikipedia.org/wiki/Software_crisis)
+* [If This Then Dev - #177.src - Craft: Lord of Craft : la communauté du code avec Cyrille Martraire](https://open.spotify.com/episode/7Kz4t8faYiaDRZApAPVJUY?si=hr8eCDSMRvCbHmmeI3Cx-g)
 
 # Crédits photos { data-background-image="charlesdeluvio-DkkVU4N1zZw-unsplash.jpg" }
 
@@ -499,6 +551,8 @@ demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA po
 * Photo by <a href="https://unsplash.com/@matthewosborn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matthew Osborn</a> on <a href="https://unsplash.com/photos/wMRIcT86SWU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@nadir_syzygy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nadir sYzYgY</a> on <a href="https://unsplash.com/photos/den6gTowZKs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@jediahowen?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Jed Owen</a> on <a href="https://unsplash.com/photos/man-in-white-shirt-planting-at-daytime-1JgUGDdcWnM?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+* Photo by <a href="https://unsplash.com/@hdbernd?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Bernd 📷 Dittrich</a> on <a href="https://unsplash.com/photos/a-plane-flying-over-a-beach-yaZVRR6X2_8?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
+* Photo by <a href="https://unsplash.com/@jaimelopes?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Jaime Lopes</a> on <a href="https://unsplash.com/photos/people-raising-hands-with-bokeh-lights-0RDBOAdnbWM?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 
 # { .blank data-background-image="theme/image page de fin.jpg" }
 
@@ -506,11 +560,15 @@ demain meetup Human Talks, je parle des dollars dans le shell. Et y'a le CARA po
 
 Julien LENORMAND
 
-Dev
+Dev & Speaker
 
 julien.lenormand@kaizen-solutions.net
 
 :::
+
+# Jouons ensemble !
+
+![bingo bullshit agile](jean-christophe pagès - bingo bullshit agile.jpg){ style="height: 500px;" }
 
 # Chaos Report (et zététique)
 
