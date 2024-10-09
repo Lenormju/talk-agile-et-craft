@@ -4,6 +4,8 @@ subtitle: synonymous with "bullshit"?
 keywords: agile, craft, dev
 author: Julien LENORMAND - Kaizen Solutions
 lang: en
+navigationMode: linear
+slideNumber: true
 ---
 
 # Quick polling { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
@@ -29,7 +31,7 @@ budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas
 
 ![Stand up](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
 
-## Constat
+## Assesment
 
 > - perfect projects
 > - negative opinion
