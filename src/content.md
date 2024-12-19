@@ -110,6 +110,7 @@ développeur englués<br/>
 plan to throw one away<br/>
 out of the tar pit (2006)<br/>
 début de la crise du logiciel<br/>
+femme enceinte en 9 mois<br/>
 ---
 </div>
 
