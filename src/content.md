@@ -65,6 +65,7 @@ on skip
 les projets grossissent, les attentes aussi<br/>
 manque de structuration et de formation<br/>
 out of the tar pit (2006)<br/>
+9 femmes ne font pas 1 bébé en 1 mois<br/>
 </div>
 
 . . .
@@ -358,17 +359,17 @@ Qui va reconsidérer son avis sur l'Agile ?
 eh bien voilà plein de ressources !
 </div>
 
-# Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
+# Community { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
 
 --------------
 
-> - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/)
+> - Conferences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/)
 > - Meetups :
->   - Technos : [Low-Code No-Code](https://www.meetup.com/groupe-meetup-no-code-grenoble/), [Java User Group (JUG)](https://www.meetup.com/AlpesJUG/), [Webdev](https://www.meetup.com/grenoble-web-development-meetup-group/), [Python](https://www.meetup.com/groupe-dutilisateurs-python-grenoble/)
+>   - Technologies : [Low-Code No-Code](https://www.meetup.com/groupe-meetup-no-code-grenoble/), [Java User Group (JUG)](https://www.meetup.com/AlpesJUG/), [Webdev](https://www.meetup.com/grenoble-web-development-meetup-group/), [Python](https://www.meetup.com/groupe-dutilisateurs-python-grenoble/)
 >   - Agile : [CARA](https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/), [CARA Beer](https://www.meetup.com/CARA-Beer/)
 >   - Craft : [Alpes Craft](https://www.meetup.com/alpescraft/), [Alpes Craft coding dojos](https://www.meetup.com/alpescraft-coding-dojos/), [Software Crafting](https://www.meetup.com/Software-Craftsmanship-Grenoble/)
->   - Autres : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/)
-> - Autres villes : Lyon, Genève, ...
+>   - Others : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/), IA, Data Engineering, ...
+> - Other cities : Lyon, Genève, ...
 
 # Bibliography { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
 
