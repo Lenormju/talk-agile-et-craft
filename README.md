@@ -1,9 +1,7 @@
 # Talk : pourquoi l'Agile ça concerne aussi les dèvs
 
-## Build
+Ou : comment l'Agilité a été volée aux dèvs
 
-Avec le script de build :
+Slides hébergées sur GitHub :
 
-```shell
-./build-pres.ps1
-```
+* [main](https://lenormju.github.io/talk-agile-et-craft/index.html)

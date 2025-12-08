@@ -3,3 +3,6 @@ plantuml-images/
 *~
 .vs
 /.idea/
+
+/venv/
+/.venv/

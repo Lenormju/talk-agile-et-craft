@@ -1,213 +1,226 @@
----
-title: Pourquoi l'Agile ça concerne aussi les dèvs
-subtitle: Au-delà des idées reçues et des buzzwords
-keywords: agile, craft, dev
-author: Julien LENORMAND - Kaizen Solutions
-lang: fr
+<style>
+.reveal section[data-background-image] h1:not(:empty) {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px 40px;
+  border-radius: 10px;
+  display: inline-block;
+  color: AliceBlue;
+}
+</style>
+
+<style>
+.column2 {
+  float: left;
+  width: 50%;
+}
+</style>
+
+<style>
+.column3 {
+  float: left;
+  width: 33%;
+}
+</style>
+
+<style>
+.reveal .slides section.bg-overlay {
+  background: rgba(255, 255, 255, 0.65);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.reveal section.bg-overlay a {
+  color: #333;
+  text-decoration: none;
+  border-bottom: 1px solid #666;
+}
+</style>
+
+<!-- .slide: data-background-image="./agile_stolen.png" -->
+# L'Agilité et les devs
+
 ---
 
-# Petit sondage pour commencer { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
+<!-- .slide: data-background-image="./nicholas-green-nPz8akkUmDI-unsplash.jpg" -->
+# Petit sondage pour commencer
+
+-v-
 
 ## Qui a une vision négative de l' "Agile" ?
 
-![Levez votre bras gauche.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px; transform: scaleX(-1);" }
+<img src="./md-duran-4KGkdzB5N78-unsplash.jpg" alt="Levez votre bras gauche." class="r-stretch" style="transform: scaleX(-1);" />
 
+-v-
 
 ## Qui a déjà vu un projet couler ?
 
-<div class="notes">
-budget, deadline, bugs, features promises non délivrées, motivation, ...
-</div>
+<img src="./md-duran-4KGkdzB5N78-unsplash.jpg" alt="Levez votre bras droit." class="r-stretch" />
 
-![Levez votre bras droit.](md-duran-4KGkdzB5N78-unsplash.jpg){ style="height: 450px;" }
+Notes:
+budget, deadline, bugs, features promises non délivrées, motivation, ...
+
+-v-
 
 ## Qui a déjà vu un projet parfait ?
 
-<div class="notes">
-budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
-</div>
+<img src="./brigitte-elsner-GUodDiHXmQA-unsplash.jpg" alt="Debout." class="r-stretch" />
 
-![Debout](brigitte-elsner-GUodDiHXmQA-unsplash.jpg){ style="height: 450px;" }
+Notes:
+budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
+
+-v-
 
 ## Constat
 
-> - debout
-> - bras gauches
-> - bras droits
+- debout  <!-- .element: class="fragment" -->
+- bras gauches  <!-- .element: class="fragment" -->
+- bras droits  <!-- .element: class="fragment" -->
 
-<div class="notes">
+Notes:
 pas assez de personnes debout<br/>
 trop de bras gauches<br/>
 pas assez de bras droits<br/>
-</div>
+
+-v-
 
 ## Solution ?
 
-![Être Agile !](petr-ruzicka-Pg7_TlRk55s-unsplash.jpg){ style="height: 450px;" }
+<img src="./petr-ruzicka-Pg7_TlRk55s-unsplash.jpg" alt="Être Agile !" class="r-stretch" />
 
-# D'où ça vient tout ce bazar ?? { data-background-image="julien-tromeur-gzo9NbuFxkk-unsplash.jpg" }
+---
 
-## Les années 50 et 60 { data-background-image="diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" }
+<!-- .slide: data-background-image="./julien-tromeur-gzo9NbuFxkk-unsplash.jpg" -->
+# D'où ça vient tout ce bazar ?
 
-<div class="notes">
+-v-
+
+## Les années 50 et 60
+
+<img src="./diane-picchiottino-1_mpz-9ssjQ-unsplash.jpg" alt="" class="r-stretch" />
+
+Notes:
 on skip
-</div>
+
+-v-
 
 ## 1968 : le triangle d'or de la gestion de projet
 
-![](ProjM_costtriangle_856_FR.jpg){ style="height: 650px;" }
+<img src="./ProjM_costtriangle_856_FR.jpg" alt="" class="r-stretch" />
+
+-v-
 
 ## 1975 : les jours-hommes
 
-<div class="notes">
+<img src="./fred_brooks_kimdir.png" alt="Fred Brooks" style="width: 900px" /> <!-- .element: class="fragment" -->
+<img src="./brooks-frederick-102676577.jpg" alt="" style="height: 800px;" /> <!-- .element: class="fragment" -->
+
+Notes:
 les projets grossissent, les attentes aussi<br/>
 manque de structuration et de formation<br/>
 out of the tar pit (2006)<br/>
-</div>
-
-. . .
-
-::: { .left }
-
-![Qui est-ce ?](fred_brooks_kimdir.png){ style="height: 450px;" }
-
-:::
-
-<div class="notes">
 Fred Brooks<br/>
 The Mythical Man-Month
-</div>
 
-. . .
-
-::: { .right }
-
-![](brooks-frederick-102676577.jpg){ style="height: 450px;" }
-
-:::
+-v-
 
 ## 1986 : la "découverte" de la complexité
 
-<div class="notes">
+<img src="./060910_UNC_Fred-Brooks.large.jpg" alt="Fred Brooks" style="width: 900px" />
+<img src="./01663532.png" alt="" style="width: 900px" /> <!-- .element: class="fragment" -->
+
+Notes:
 l'industrie continue de chercher des solutions pour réussir les projets<br/>
 hacks (films), accidents (Therac-25)<br/>
 1985 : The Standish Group commence à compiler des statistiques affolantes dans son "chaos report"<br/>
-</div>
-
-. . .
-
-::: { .left }
-
-![Qui est-ce ?](060910_UNC_Fred-Brooks.large.jpg){ style="height: 450px;" }
-
-:::
-
-<div class="notes">
-Fred Brooks<br/>
-No Silver Bullet<br/>
-</div>
-
-. . .
-
-::: { .right }
-
-![](01663532.png){ style="height: 450px;" }
-
-:::
-
-<div class="notes">
 différence essentielle/accidentelle<br/>
 les outils gèrent l'accidentelle<br/>
 s'adapter pour l'essentielle, itératif<br/>
 le logiciel est une industrie un peu à part :<br/>
 - sa nature malléable est à double tranchant, on se permet de changer les requirements d'un projet<br/>
 - et on ne sait pas comment le développer, on ne partage pas assez nos expériences et techniques<br/>
-</div>
+
+-v-
 
 ## 1990~99 : les méthodes "légères"
 
-. . .
+<div class="row">
+<div class="column3 fragment">
 
-![Kent Beck](Kent_Beck_1.jpg){ style="height: 250px;" }
+<img src="./Kent_Beck_1.jpg" alt="Kent Beck" style="width: 450px;" />
 
-<div class="notes">
-effervescence des méthodes pour replacer Waterfall
+</div>
+<div class="column3 fragment">
+
+<img src="./Extreme_Programming.svg.png" alt="1999 : Extreme Programming" class="width: 700px;" />
+
+</div>
+<div class="column3 fragment">
+
+<img src="./Body-Image-2.png" alt="1996 : SCRUM (v1.5?)" style="width: 600px;" />
+
+</div>
 </div>
 
-. . .
-
-::: { .left }
-
-![1999 : Extreme Programming](Extreme_Programming.svg.png){ style="height: 400px;" }
-
-:::
-
-<div class="notes">
+Notes:
+effervescence des méthodes pour replacer Waterfall
 consolidations des bonnes pratiques, hautement incrémental<br/>
 keynote d'Alpes Craft 2023<br/>
-</div>
-
-. . .
-
-::: { .right }
-
-![1996 : SCRUM (v1.5?)](Body-Image-2.png){ style="height: 400px;" }
-
-:::
-
-<div class="notes">
 d'autres méthodes : RAD, Crystal, Lean, ...<br/>
 pull versus Push, queueing theory, ...<br/>
-</div>
 
-# 2001 : la naissance de l'Agile { data-background-image="roger-chapman-jAOaFkCwwg0-unsplash.jpg" }
+---
+
+<!-- .slide: data-background-image="./roger-chapman-jAOaFkCwwg0-unsplash.jpg" -->
+# 2001 : la naissance de l'Agile
+
+-v-
 
 ## Le Manifeste
 
-![The Agile Manifesto](Manifeste Agile.png){ style="height: 600px;" }
+<img src="./Manifeste Agile.png" alt="The Agile Manifesto" class="r-stretch" />
 
-<div class="notes">
+Notes:
 4 valeurs<br/>
 insister sur l'empirisme "nous avons trouvé" et le partage<br/>
-</div>
+
+-v-
 
 ## Les 12 principes
 
-<div class="notes">
+<div class="row">
+<div class="column2">
+
+1. satisfaire dès le début et en continu  <!-- .element: class="fragment" -->
+2. savoir répondre au changement  <!-- .element: class="fragment" -->
+3. livrer très fréquemment  <!-- .element: class="fragment" -->
+4. travailler ensemble  <!-- .element: class="fragment" -->
+5. avoir la motivation et la confiance  <!-- .element: class="fragment" -->
+6. dialoguer  <!-- .element: class="fragment" -->
+
+</div>
+<div class="column2">
+
+7. faire un logiciel fonctionnel  <!-- .element: class="fragment" -->
+8. avoir un rythme soutenable  <!-- .element: class="fragment" -->
+9. excellence technique et bonne conception  <!-- .element: class="fragment" -->
+10. simplicité pour éviter le gâchis  <!-- .element: class="fragment" -->
+11. auto-organisation  <!-- .element: class="fragment" -->
+12. auto-amélioration  <!-- .element: class="fragment" -->
+
+</div>
+</div>
+
+Notes:
 qui parlent du boulot de dèv<br/>
 je les ai reformulés<br/>
-</div>
 
-::: { .left }
-
-> - livrer souvent
-> - savoir répondre au changement
-> - travailler ensemble
-> - garder la motivation
-> - dialoguer
-> - faire un logiciel fonctionnel
-
-:::
-
-::: { .right }
-
-> - avoir un rythme soutenable et maintenable
-> - excellence technique et bonne conception
-> - simplicité pour éviter le gâchis
-> - auto-organisation
-> - auto-amélioration
-> -  
-
-:::
-
-<div class="notes">
-3ème redite du 1er<br/>
-confiance, respect<br/>
-</div>
+-v-
 
 ## Les signataires
 
-<div class="notes">
+<img src="./Signataires Manifeste Agile.png" alt="" class="r-stretch" />
+
+Notes:
 17 influenceurs "thought leaders" :<br/>
 Kent Beck : XP<br/>
 Alistair Cockburn : Hexagonal (2005)<br/>
@@ -216,103 +229,105 @@ Martin Fowler : dependency injection, books : Refactoring, PoEAA<br/>
 Andrew Hunt : Pragmatic + Dave Thomas<br/>
 Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
 ...<br/>
+
+---
+
+<!-- .slide: data-background-image="./quino-al-P05VBPvNr3s-unsplash.jpg" -->
+# L'échec de l'Agile
+
+<div class="row">
+<div class="column2 fragment">
+
+<img src="./DiQoTqcW4AAEeZS.jpg" alt="L'ognon agile" class="r-stretch" />
+
+</div>
+<div class="column2 fragment">
+
+<img src="./Manifesto Half-Arsed.png" alt="Manifeste Agile bâclé" class="r-stretch" />
+
+</div>
 </div>
 
-![](Signataires Manifeste Agile.png){ style="height: 600px;" }
-
-# L'échec de l'Agile { data-background-image="quino-al-P05VBPvNr3s-unsplash.jpg" }
-
-<div class="notes">
+Notes:
 mais tout ne s'est pas passé comme espéré<br/>
-</div>
-
-. . .
-
-::: { .left }
-
-![L'onion agile](DiQoTqcW4AAEeZS.jpg){ style="height: 450px;" }
-
-:::
-
-<div class="notes">
 manifeste trop vague<br/>
 pas "clé en main"<br/>
 demande de vraiment changer des choses<br/>
 je voulais faire un talk : 15 fausses pratiques Agile<br/>
 "le développement de logiciels Agile-du-cul"<br/>
-</div>
-
-. . .
-
-::: { .right }
-
-![Le Manifeste Agile-du-cul](Manifesto Half-Arsed.png){ style="height: 450px;" }
-
-:::
-
-<div class="notes">
 on préfère un logiciel qui fonctionne plutôt que de la doc, mais faut que la doc soit complète quand même !<br/>
 les humains et leurs interactions plutôt que les outils et les process, mais tant que les outils sont bien utilisés pour suivre process à la lettre !<br/>
-</div>
-
-<div class="notes">
 "Agile Industrial Complex" - Allen Holub<br/>
 fake Agile, no true scotsman<br/>
 dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
-</div>
 
-## No true Scotsman { data-background-image="lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" }
+-v-
 
-# 2009 : une descendance de l'Agile { data-background-image="birth_prep Markus Spiske Unsplash.png" }
+## No true Scotsman
 
-. . .
+<img src="./lucrezia-carnelos--ZEisa0stzI-unsplash.jpg" alt="" class="r-stretch" />
 
-* "Craftsmanship over Crap" - Uncle Bob
+---
+
+<!-- .slide: data-background-image="./birth_prep Markus Spiske Unsplash.png" -->
+# 2009 : une descendance de l'Agile
+
+-v-
+
+> "Craftsmanship over Crap" -- Uncle Bob (Robert C. Martin)
+
+-v-
 
 ## Le Manifeste de l'Artisanat Logiciel
 
-![The Software Craft Manifesto](Craft Manifesto.png){ style="height: 600px;" }
+<img src="./Craft Manifesto.png" alt="The Software Craft Manifesto" class="r-stretch" />
 
-<div class="notes">
+Notes:
 4 valeurs<br/>
 insister sur la pratique et l'entraide<br/>
 Uncle Bob en a proposé 12 principes<br/>
-</div>
+
+-v-
 
 ## Les pratiques Craft
 
-> - TDD/baby steps
-> - ATDD/BDD
-> - DDD (patterns stratégique et tactique : ES, Hexa, bus, ...)
-> - software architecture
-> - refactoring
-> - test
-> - pair/mob working
-> - CI
-> - maîtrise des outils
-> - ...
+- TDD/baby steps  <!-- .element: class="fragment" -->
+- ATDD/BDD  <!-- .element: class="fragment" -->
+- DDD (patterns stratégique et tactique : ES, Hexa, bus, ...)  <!-- .element: class="fragment" -->
+- software architecture  <!-- .element: class="fragment" -->
+- refactoring  <!-- .element: class="fragment" -->
+- test  <!-- .element: class="fragment" -->
+- pair/mob working  <!-- .element: class="fragment" -->
+- CI  <!-- .element: class="fragment" -->
+- maîtrise des outils  <!-- .element: class="fragment" -->
+- ...  <!-- .element: class="fragment" -->
 
-<div class="notes">
+Notes:
 vraiment le versant technique des choses<br/>
 basé sur le programme d'Alpes Craft 2023<br/>
-</div>
 
-# Mon avis { data-background-image="nadir-syzygy-den6gTowZKs-unsplash.jpg" }
+---
+
+<!-- .slide: data-background-image="./nadir-syzygy-den6gTowZKs-unsplash.jpg" -->
+# Mon avis
+
+-v-
 
 ## Getting sh*t done
 
-> - Transparence sur l'avancement
-> - Emphase sur le fait de **terminer**
-> - Distinction entre aboutir et livrer de la valeur
-> - Faire plutôt que d'échouer à planifier
+- Transparence sur l'avancement  <!-- .element: class="fragment" -->
+- Emphase sur le fait de terminer  <!-- .element: class="fragment" -->
+- Distinction entre aboutir et livrer de la valeur  <!-- .element: class="fragment" -->
+- Faire plutôt que d'échouer à planifier  <!-- .element: class="fragment" -->
 
-<div class="notes">
+Notes:
 Definition of done<br/>
-</div>
+
+-v-
 
 ## Responsabilisation et autonomie professionnelle
 
-. . .
+<div>
 
 > J’hallucine de la chasse aux sorcières des managers sur Linkedin.
 > [...]
@@ -325,56 +340,82 @@ Definition of done<br/>
 
 -- [Nolwenn Bernache-Assollant • Coach en leadership, sur LinkedIn](https://www.linkedin.com/posts/nolwenn-bernache-assollant_jhallucine-de-la-chasse-aux-sorci%C3%A8res-des-activity-7069190726177157120-YC6h)
 
-. . .
+</div>  <!-- .element: class="fragment" -->
+
+<div>
 
 > Ce qui rend quelqu'un (ou sa conduite) digne d'estime, de récompense, eu égard aux difficultés surmontées
 
 -- [Définition du "mérite" sur Larousse.fr](https://www.larousse.fr/dictionnaires/francais/m%C3%A9rite/50639)
 
-<div class="notes">
+</div>  <!-- .element: class="fragment" -->
+
+Notes:
 réciproque : engagement utiles et atteignables => motivation à les atteindre, engagement
-</div>
+
+-v-
 
 ## Implication
 
-> - Taylorisme
-> - Devenir partie-prenante
-> - Accompagner le changement
-> - Être serein
-> - Être humain
-> - Être fier
+- refuser le Taylorisme  <!-- .element: class="fragment" -->
+- Devenir partie-prenante  <!-- .element: class="fragment" -->
+- Accompagner le changement  <!-- .element: class="fragment" -->
+- Être serein  <!-- .element: class="fragment" -->
+- Être humain  <!-- .element: class="fragment" -->
+- Être fier  <!-- .element: class="fragment" -->
 
-<div class="notes">
+Notes:
 sérénité
-</div>
 
-# Sondage final { data-background-image="nicholas-green-nPz8akkUmDI-unsplash.jpg" }
+---
 
+<!-- .slide: data-background-image="./nicholas-green-nPz8akkUmDI-unsplash.jpg" -->
+# Sondage final
+
+Notes:
 Qui va reconsidérer son avis sur l'Agile ?
-
-<div class="notes">
 eh bien voilà plein de ressources !
-</div>
 
-# Communauté { data-background-image="matthew-osborn-wMRIcT86SWU-unsplash.jpg" }
+---
 
---------------
+<!-- .slide: data-background-image="./matthew-osborn-wMRIcT86SWU-unsplash.jpg" -->
+# Communauté
 
-> - Conférences : [Alpes Craft](https://www.alpescraft.fr/), [Agile Grenoble](http://agile-grenoble.org/), [SnowCamp](https://snowcamp.io/)
-> - Meetups :
->   - Technos : [Low-Code No-Code](https://www.meetup.com/groupe-meetup-no-code-grenoble/), [Java User Group (JUG)](https://www.meetup.com/AlpesJUG/), [Webdev](https://www.meetup.com/grenoble-web-development-meetup-group/), [Python](https://www.meetup.com/groupe-dutilisateurs-python-grenoble/)
->   - Agile : [CARA](https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/), [CARA Beer](https://www.meetup.com/CARA-Beer/)
->   - Craft : [Alpes Craft](https://www.meetup.com/alpescraft/), [Alpes Craft coding dojos](https://www.meetup.com/alpescraft-coding-dojos/), [Software Crafting](https://www.meetup.com/Software-Craftsmanship-Grenoble/)
->   - Autres : [TupperLibre](https://www.meetup.com/tupperlibre/), [La Turbine.coop](https://www.meetup.com/Turbine-Coop-Grenoble/), [Human Talks](https://www.meetup.com/humantalks-grenoble/), [NightClazz Zenika](https://www.meetup.com/nightclazz-by-zenikagrenoble/)
-> - Autres villes : Lyon, Genève, ...
+<!-- .slide: class="bg-overlay" -->
 
-# Sources biblio { data-background-image="artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" }
+<ul>
+  <li class="fragment">Conférences : <a href="https://www.alpescraft.fr/">Alpes Craft</a>, <a href="http://agile-grenoble.org/">Agile Grenoble</a>, <a href="https://snowcamp.io/">SnowCamp</a></li>
+  <li class="fragment">Meetups :
+    <ul>
+      <li class="fragment">Technos : <a href="https://www.meetup.com/groupe-meetup-no-code-grenoble/">Low-Code No-Code</a>, <a href="https://www.meetup.com/AlpesJUG/">Java User Group (JUG)</a>, <a href="https://www.meetup.com/grenoble-web-development-meetup-group/">Webdev</a>, <a href="https://www.meetup.com/groupe-dutilisateurs-python-grenoble/">Python</a>, ...</li>
+      <li class="fragment">Agile : <a href="https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/">CARA</a>, <a href="https://www.meetup.com/CARA-Beer/">CARA Beer</a></li>
+      <li class="fragment">Craft : <a href="https://www.meetup.com/alpescraft/">Alpes Craft</a>, <a href="https://www.meetup.com/alpescraft-coding-dojos/">Alpes Craft coding dojos</a>, <a href="https://www.meetup.com/Software-Craftsmanship-Grenoble/">Software Crafting</a></li>
+      <li class="fragment">Autres : <a href="https://www.meetup.com/tupperlibre/">TupperLibre</a>, <a href="https://www.meetup.com/Turbine-Coop-Grenoble/">La Turbine.coop</a>, <a href="https://www.meetup.com/humantalks-grenoble/">Human Talks</a>, <a href="https://www.meetup.com/nightclazz-by-zenikagrenoble/">NightClazz Zenika</a>, ...</li>
+    </ul>
+  </li>
+  <li class="fragment">Autres villes : Lyon, Genève, ...</li>
+</ul>
+
+---
+
+<!-- .slide: data-background-image="./artem-maltsev-vgQFlPq8tVQ-unsplash.jpg" -->
+# Sources biblio
+
+<!-- .slide: class="bg-overlay" -->
 
 * [History of software engineering](https://en.wikipedia.org/wiki/History_of_software_engineering)
 * [The Principles of Craftsmanship](https://blog.cleancoder.com/uncle-bob/2013/02/10/ThePrinciplesOfCraftsmanship.html)
 * [History: The Agile Manifesto](https://agilemanifesto.org/history.html)
 
-# Crédits photos { data-background-image="charlesdeluvio-DkkVU4N1zZw-unsplash.jpg" }
+---
+
+<!-- .slide: data-background-image="./charlesdeluvio-DkkVU4N1zZw-unsplash.jpg" -->
+# Crédits photos
+
+<!-- .slide: class="bg-overlay" -->
+
+<div class="row">
+<div class="column2">
 
 * Photo by <a href="https://unsplash.com/@julientromeur?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">julien Tromeur</a> on <a href="https://unsplash.com/photos/gzo9NbuFxkk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@mdesign85?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">MD Duran</a> on <a href="https://unsplash.com/photos/4KGkdzB5N78?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
@@ -391,6 +432,10 @@ eh bien voilà plein de ressources !
 * Photo by <a href="https://unsplash.com/@x124hkmaudius?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Roger Chapman</a> on <a href="https://unsplash.com/photos/jAOaFkCwwg0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * [Schéma de l'Extreme Programming](https://commons.wikimedia.org/wiki/File:Extreme_Programming.svg)
 * [Schéma de SCRUM](https://blog.bydrec.com/a-comprehensive-comparison-between-the-agile-scrum-and-waterfall-methodology)
+
+</div>
+<div class="column2">
+
 * [Photo de Kent Beck jeune](https://commons.wikimedia.org/wiki/File:Kent_Beck_1.jpg)
 * Photo by <a href="https://unsplash.com/@quinoal?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Quino Al</a> on <a href="https://unsplash.com/photos/P05VBPvNr3s?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Screenshots of [agilemanifesto.org](https://agilemanifesto.org/)
@@ -401,15 +446,10 @@ eh bien voilà plein de ressources !
 * Photo by <a href="https://unsplash.com/@matthewosborn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matthew Osborn</a> on <a href="https://unsplash.com/photos/wMRIcT86SWU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@nadir_syzygy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nadir sYzYgY</a> on <a href="https://unsplash.com/photos/den6gTowZKs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 
+</div>
+</div>
 
-# { .blank data-background-image="theme/image page de fin.jpg" }
+---
 
-::: { .contact }
-
-Julien LENORMAND
-
-Responsable du Pôle Software
-
-julien.lenormand@kaizen-solutions.net
-
-:::
+<!-- .slide: data-background-image="./agile_liberated.png" -->
+# Questions
