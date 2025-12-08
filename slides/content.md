@@ -36,8 +36,8 @@
 }
 </style>
 
-<!-- .slide: data-background-image="./agile_stolen.png" -->
-# L'Agilité et les devs
+<!-- .slide: data-background-image="./craig-minkley-RdiiScJJUEo-unsplash.jpg" -->
+# Les devs et l'Agilité
 
 ---
 
@@ -86,6 +86,22 @@ pas assez de bras droits<br/>
 ## Solution ?
 
 <img src="./petr-ruzicka-Pg7_TlRk55s-unsplash.jpg" alt="Être Agile !" class="r-stretch" />
+
+---
+
+# Présentation
+
+Julien Lenormand 🤸
+
+Dev / DevOps / Craft / Talks
+
+<img src="./julien_lenormand_logo.png" alt="" width="700px" />
+
+Notes:
+* 7 ans XP (en 2025)
+* nombreuses conférences
+* confs Agile : Grenoble 2023/24/25, ATAM 23, Niort 24, Genève 25
+* confs IMAG
 
 ---
 
@@ -230,6 +246,33 @@ Andrew Hunt : Pragmatic + Dave Thomas<br/>
 Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
 ...<br/>
 
+-v-
+
+## Agile, agilité, méthode et framework
+
+<div class="row">
+<div class="column3 fragment">
+
+<img src="./Body-Image-2.png" alt="Boucle Scrum" class="r-stretch" />
+
+</div>
+<div class="column3 fragment">
+
+<img src="./kanban-board.png" alt="Board Kanban" class="r-stretch" />
+
+</div>
+<div class="column3 fragment">
+
+<img src="./SAFE-Full-1024x689.png" alt="Schéma de SAFe" class="r-stretch" />
+
+</div>
+</div>
+
+Notes:
+* SCRUM Guide (16 pages)
+* organismes de formation
+* business, consulting et conférences
+
 ---
 
 <!-- .slide: data-background-image="./quino-al-P05VBPvNr3s-unsplash.jpg" -->
@@ -260,6 +303,7 @@ les humains et leurs interactions plutôt que les outils et les process, mais ta
 "Agile Industrial Complex" - Allen Holub<br/>
 fake Agile, no true scotsman<br/>
 dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
+dépérissement des conférences (manque de résultat, "transformation" et coaching, non-renouvellement des sujets)
 
 -v-
 
@@ -274,7 +318,15 @@ dévoiement : cargo-cult, Agile-washing, red flag, mauvaise qualité
 
 -v-
 
+<a href="https://martinfowler.com/bliki/FlaccidScrum.html" class="fragment">Flaccid Scrum - Martin Fowler</a>
+
+Heart of Agile - Alistair Cockburn  <!-- .element: class="fragment" -->
+
+<div class="fragment">
+
 > "Craftsmanship over Crap" -- Uncle Bob (Robert C. Martin)
+
+</div>
 
 -v-
 
@@ -306,6 +358,23 @@ Notes:
 vraiment le versant technique des choses<br/>
 basé sur le programme d'Alpes Craft 2023<br/>
 
+-v-
+
+## Le DevOps et DORA
+
+<div class="row">
+<div class="column2 fragment">
+
+<img src="./schema-devops.png" alt="La boucle DevOps" class="r-stretch fragment" />
+
+</div>
+<div class="column2 fragment">
+
+<img src="./DORA-DevOps-software-metrics.png" alt="4 métriques DORA" class="r-stretch fragment" />
+
+</div>
+</div>
+
 ---
 
 <!-- .slide: data-background-image="./nadir-syzygy-den6gTowZKs-unsplash.jpg" -->
@@ -319,6 +388,7 @@ basé sur le programme d'Alpes Craft 2023<br/>
 - Emphase sur le fait de terminer  <!-- .element: class="fragment" -->
 - Distinction entre aboutir et livrer de la valeur  <!-- .element: class="fragment" -->
 - Faire plutôt que d'échouer à planifier  <!-- .element: class="fragment" -->
+- Raccourcir la boucle de feedback  <!-- .element: class="fragment" -->
 
 Notes:
 Definition of done<br/>
@@ -365,7 +435,6 @@ réciproque : engagement utiles et atteignables => motivation à les atteindre, 
 - Être fier  <!-- .element: class="fragment" -->
 
 Notes:
-sérénité
 
 ---
 
@@ -441,15 +510,21 @@ eh bien voilà plein de ressources !
 * Screenshots of [agilemanifesto.org](https://agilemanifesto.org/)
 * Screenshot of [halfarsedagilemanifesto.org](https://www.halfarsedagilemanifesto.org/)
 * Photo by <a href="https://unsplash.com/@ciabattespugnose?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Lucrezia Carnelos</a> on <a href="https://unsplash.com/photos/-ZEisa0stzI?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-* Photo by [Markus Spiske on Unsplash](https://unsplash.com/photos/L6rjVRIVThA) that I do not have the license for
-* Screenshot of [manifesto.softwarecraftsmanship.org](http://manifesto.softwarecraftsmanship.org/)
+* Photo by [Markus Spiske on Unsplash](https://unsplash.com/photos/L6rjVRIVThA)
+* Screenshot of [softwarecraftsmanship.org](http://manifesto.softwarecraftsmanship.org/)
 * Photo by <a href="https://unsplash.com/@matthewosborn?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Matthew Osborn</a> on <a href="https://unsplash.com/photos/wMRIcT86SWU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 * Photo by <a href="https://unsplash.com/@nadir_syzygy?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Nadir sYzYgY</a> on <a href="https://unsplash.com/photos/den6gTowZKs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+* Image d'un board Kanban via [bocasay.com](https://www.bocasay.com/kanban-method-it-development-projects/)
+* Schéma de SAFe via [spectrumgroupe.fr](https://spectrumgroupe.fr/en/blog/the-safe-method-in-a-nutshell/)
+* Logo de Heart of Agile via [heartofagile.com](https://heartofagile.com/)
+* Schéma du DevOps via [adimeo.com](https://www.adimeo.com/blog/devops-une-r-evolution-en-marche)
+* Schéma des métriques DORA via [devdynamics.ai](https://devdynamics.ai/blog/the-ultimate-guide-to-dora-software-metrics-what-they-are-and-why-they-matter/)
+* Photo by <a href="https://unsplash.com/@minkleyc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Craig Minkley</a> on <a href="https://unsplash.com/photos/a-bird-with-a-yellow-beak-RdiiScJJUEo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 
 </div>
 </div>
 
 ---
 
-<!-- .slide: data-background-image="./agile_liberated.png" -->
-# Questions
+<!-- .slide: data-background-image="./craig-minkley-RdiiScJJUEo-unsplash.jpg" -->
+# Questions et débat
