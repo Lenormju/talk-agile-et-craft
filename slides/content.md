@@ -41,30 +41,31 @@
 
 ---
 
-<!-- .slide: data-background-image="./nicholas-green-nPz8akkUmDI-unsplash.jpg" -->
-# Petit sondage pour commencer
+# Présentation
+
+Julien Lenormand 🤸
+
+Dev / DevOps / Craft / CyberSécurité / Talks
+
+<img src="./julien_lenormand_logo.png" alt="" width="700px" />
+
+Notes:
+* 8 ans XP (en 2026), la majorité « en Agilité »
+* nombreuses conférences dev
+* confs Agile : Grenoble 2023/24/25, ATAM 23, Niort 24, Genève 25
+* confs IMAG
+
+---
+
+# Problème
+
+<img src="./group-projects-v0-gGyDh7DjEv9W0lxjVPWA_S7SE9SxJS5hVP6RDepNVdw.webp" alt="Être Agile !" class="r-stretch" />
 
 -v-
 
 ## Solution ?
 
 <img src="./petr-ruzicka-Pg7_TlRk55s-unsplash.jpg" alt="Être Agile !" class="r-stretch" />
-
----
-
-# Présentation
-
-Julien Lenormand 🤸
-
-Dev / DevOps / Craft / Talks
-
-<img src="./julien_lenormand_logo.png" alt="" width="700px" />
-
-Notes:
-* 7 ans XP (en 2025)
-* nombreuses conférences
-* confs Agile : Grenoble 2023/24/25, ATAM 23, Niort 24, Genève 25
-* confs IMAG
 
 ---
 
@@ -98,7 +99,12 @@ les projets grossissent, les attentes aussi<br/>
 manque de structuration et de formation<br/>
 out of the tar pit (2006)<br/>
 Fred Brooks<br/>
-The Mythical Man-Month
+The Mythical Man-Month :<br/>
+* Loi de Brooks : ajouter des personnes à un projet en retard ne le retarde davantage, "9 femmes ..."<br/>
+* l'homme-mois est un mythe (croissance exponentielle des canaux de communication)<br/>
+* sous-estimation de la durée des tâches<br/>
+* "prévoyez d'en jeter un"<br/>
+* les données avant le code : "show me your database ..."
 
 -v-
 
@@ -117,6 +123,19 @@ s'adapter pour l'essentielle, itératif<br/>
 le logiciel est une industrie un peu à part :<br/>
 - sa nature malléable est à double tranchant, on se permet de changer les requirements d'un projet<br/>
 - et on ne sait pas comment le développer, on ne partage pas assez nos expériences et techniques<br/>
+importance du bon design, de la bonne architecture, des gens qui ont ces compétences<br/>
+les outils et techniques n'apporteront pas des gains de productivité<br/>
+invisibilité de la complexité<br/>
+
+-v-
+
+## Une vision caricaturale des projets logiciels
+
+<img src="./Royce 1970 Waterfall.png" alt="" style="width: 800px;" /> <!-- .element: class="fragment" -->
+<img src="./Cycle_V_temps_details.jpeg" alt="" style="width: 800px;" /> <!-- .element: class="fragment" -->
+
+Notes:
+https://www.praxisframework.org/files/royce1970.pdf
 
 -v-
 
@@ -131,6 +150,13 @@ le logiciel est une industrie un peu à part :<br/>
 <div class="column3 fragment">
 
 <img src="./Extreme_Programming.svg.png" alt="1999 : Extreme Programming" class="width: 700px;" />
+
+* Refactoring <!-- .element: class="fragment" -->
+* YAGNI <!-- .element: class="fragment" -->
+* intégration continue <!-- .element: class="fragment" -->
+* collective ownership <!-- .element: class="fragment" -->
+
+Valeurs : communication, simplicité, feedback, courage, et respect <!-- .element: class="fragment" -->
 
 </div>
 <div class="column3 fragment">
@@ -483,6 +509,7 @@ eh bien voilà plein de ressources !
 * Schéma du DevOps via [adimeo.com](https://www.adimeo.com/blog/devops-une-r-evolution-en-marche)
 * Schéma des métriques DORA via [devdynamics.ai](https://devdynamics.ai/blog/the-ultimate-guide-to-dora-software-metrics-what-they-are-and-why-they-matter/)
 * Photo by <a href="https://unsplash.com/@minkleyc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Craig Minkley</a> on <a href="https://unsplash.com/photos/a-bird-with-a-yellow-beak-RdiiScJJUEo?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+* Schéma de Cycle en V via [Wikipédia CC BY-SA 3.0](https://fr.wikipedia.org/wiki/Cycle_en_V#/media/Fichier:Cycle_V_temps_details.JPG)
 
 </div>
 </div>
