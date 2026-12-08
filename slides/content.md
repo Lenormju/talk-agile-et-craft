@@ -276,6 +276,10 @@ Notes:
 
 ---
 
+# Des exemples
+
+---
+
 <!-- .slide: data-background-image="./quino-al-P05VBPvNr3s-unsplash.jpg" -->
 # L'Agile en vrai
 
