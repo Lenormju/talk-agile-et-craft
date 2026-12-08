@@ -6,3 +6,4 @@ plantuml-images/
 
 /venv/
 /.venv/
+dist/
