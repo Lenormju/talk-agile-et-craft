@@ -49,6 +49,10 @@ Dev / DevOps / Craft / CyberSécurité / Talks
 
 <img src="./julien_lenormand_logo.png" alt="" width="700px" />
 
+<img src="./logo-yeeso.webp" alt="" width="200px" style="vertical-align: middle;" /> : L'avenir de l'IT avec les femmes
+
+<img src="./afpy-logo.webp" alt="" width="200px" style="vertical-align: middle;" /> : Association Francophone de Python
+
 Notes:
 * 8 ans XP (en 2026), la majorité « en Agilité »
 * nombreuses conférences dev
@@ -156,8 +160,6 @@ https://www.praxisframework.org/files/royce1970.pdf
 * intégration continue <!-- .element: class="fragment" -->
 * collective ownership <!-- .element: class="fragment" -->
 
-Valeurs : communication, simplicité, feedback, courage, et respect <!-- .element: class="fragment" -->
-
 </div>
 <div class="column3 fragment">
 
@@ -244,28 +246,38 @@ Uncle Bob : SOLID, Clean Code, Clean Architecture<br/>
 
 <img src="./Body-Image-2.png" alt="Boucle Scrum" class="r-stretch" />
 
+Transparence<br/>
+Inspection<br/>
+Adaptation<br/>
+
 </div>
 <div class="column3 fragment">
 
 <img src="./kanban-board.png" alt="Board Kanban" class="r-stretch" />
+
+Visualiser, WIP, Flux
 
 </div>
 <div class="column3 fragment">
 
 <img src="./SAFE-Full-1024x689.png" alt="Schéma de SAFe" class="r-stretch" />
 
+🤑🤑🤑🤑🤑
+
 </div>
 </div>
 
 Notes:
-* SCRUM Guide (16 pages)
-* organismes de formation
-* business, consulting et conférences
+* SM, PO, backlog, rétro, sprint planning, poker planning, points de complexité, buzzwords et sectarisme<br/>
+* SCRUM Guide 2020 (14 pages)<br/>
+* organismes de formation/certification<br/>
+* business, consulting et conférences<br/>
+* "scrum c'est éclaté au sol"<br/>
 
 ---
 
 <!-- .slide: data-background-image="./quino-al-P05VBPvNr3s-unsplash.jpg" -->
-# L'échec de l'Agile
+# L'Agile en vrai
 
 <div class="row">
 <div class="column2 fragment">
@@ -307,7 +319,11 @@ dépérissement des conférences (manque de résultat, "transformation" et coach
 
 -v-
 
-<a href="https://martinfowler.com/bliki/FlaccidScrum.html" class="fragment">Flaccid Scrum - Martin Fowler</a>
+<img src="./Flaccid Scrum.png" alt="" style="width: 600px;" />
+
+[Agile vs Scrum and Flaccid Scrum - Uncle Bob](https://www.youtube.com/watch?v=kxk3Kg7LofY)  <!-- .element: class="fragment" -->
+
+[Flaccid Scrum - Martin Fowler (2009)](https://martinfowler.com/bliki/FlaccidScrum.html)  <!-- .element: class="fragment" -->
 
 Heart of Agile - Alistair Cockburn  <!-- .element: class="fragment" -->
 
@@ -354,12 +370,14 @@ basé sur le programme d'Alpes Craft 2023<br/>
 <div class="row">
 <div class="column2 fragment">
 
-<img src="./schema-devops.png" alt="La boucle DevOps" class="r-stretch fragment" />
+<img src="./schema-devops.png" alt="La boucle DevOps" class="r-stretch" style="width: 800px" />
 
 </div>
 <div class="column2 fragment">
 
-<img src="./DORA-DevOps-software-metrics.png" alt="4 métriques DORA" class="r-stretch fragment" />
+<img src="./DORA-DevOps-software-metrics.png" alt="4 métriques DORA" class="r-stretch" />
+
+Get better at getting better
 
 </div>
 </div>
@@ -384,33 +402,19 @@ Definition of done<br/>
 
 -v-
 
-## Responsabilisation et autonomie professionnelle
+## Organisation du travail
 
-<div>
-
-> J’hallucine de la chasse aux sorcières des managers sur Linkedin.
-> [...]
-> Sur Linkedin, tout le monde réclame de l’autonomie au travail, de la confiance, et un environnement bienveillant.
-> C'est Normal.
-> Mais [...]
-> [...]
-> 📌 L’autonomie, ça se gagne en montrant qu’on la mérite.
-> [...]
-
--- [Nolwenn Bernache-Assollant • Coach en leadership, sur LinkedIn](https://www.linkedin.com/posts/nolwenn-bernache-assollant_jhallucine-de-la-chasse-aux-sorci%C3%A8res-des-activity-7069190726177157120-YC6h)
-
-</div>  <!-- .element: class="fragment" -->
-
-<div>
-
-> Ce qui rend quelqu'un (ou sa conduite) digne d'estime, de récompense, eu égard aux difficultés surmontées
-
--- [Définition du "mérite" sur Larousse.fr](https://www.larousse.fr/dictionnaires/francais/m%C3%A9rite/50639)
-
-</div>  <!-- .element: class="fragment" -->
+- le dev est un métier social  <!-- .element: class="fragment" -->
+- le dev est un métier technique  <!-- .element: class="fragment" -->
+- le dev est un métier complexe  <!-- .element: class="fragment" -->
+- ➡️ systèmes socio-techniques  <!-- .element: class="fragment" -->
+- construire une équipe  <!-- .element: class="fragment" -->
+  - Project Aristotle : sécurité psy, fiabilité, structure claire, sens et impact  <!-- .element: class="fragment" -->
+- organiser la collaboration  <!-- .element: class="fragment" -->
+- management, direction et objectifs hors projet  <!-- .element: class="fragment" -->
 
 Notes:
-réciproque : engagement utiles et atteignables => motivation à les atteindre, engagement
+https://rework.withgoogle.com/intl/en/guides/understand-team-effectiveness
 
 -v-
 
@@ -427,12 +431,16 @@ Notes:
 
 ---
 
-<!-- .slide: data-background-image="./nicholas-green-nPz8akkUmDI-unsplash.jpg" -->
-# Sondage final
+# Mise-à-jour pour 2026/2027
+
+* état de l'Agile en France et dans le monde  <!-- .element: class="fragment" -->
+* IA  <!-- .element: class="fragment" -->
+* évolution du métier  <!-- .element: class="fragment" -->
 
 Notes:
-Qui va reconsidérer son avis sur l'Agile ?
-eh bien voilà plein de ressources !
+agile has been, mort de l'agile en france<br/>
+Ai, product, ingé (définition = trouver les problèmes)<br/>
+Ma conf snowcamp 2026, la conf cara, la conf alan devfest lyon : builder<br/>
 
 ---
 
@@ -441,18 +449,11 @@ eh bien voilà plein de ressources !
 
 <!-- .slide: class="bg-overlay" -->
 
-<ul>
-  <li class="fragment">Conférences : <a href="https://www.alpescraft.fr/">Alpes Craft</a>, <a href="http://agile-grenoble.org/">Agile Grenoble</a>, <a href="https://snowcamp.io/">SnowCamp</a></li>
-  <li class="fragment">Meetups :
-    <ul>
-      <li class="fragment">Technos : <a href="https://www.meetup.com/groupe-meetup-no-code-grenoble/">Low-Code No-Code</a>, <a href="https://www.meetup.com/AlpesJUG/">Java User Group (JUG)</a>, <a href="https://www.meetup.com/grenoble-web-development-meetup-group/">Webdev</a>, <a href="https://www.meetup.com/groupe-dutilisateurs-python-grenoble/">Python</a>, ...</li>
-      <li class="fragment">Agile : <a href="https://www.meetup.com/club-agile-rhone-alpes-grenoble-cara/">CARA</a>, <a href="https://www.meetup.com/CARA-Beer/">CARA Beer</a></li>
-      <li class="fragment">Craft : <a href="https://www.meetup.com/alpescraft/">Alpes Craft</a>, <a href="https://www.meetup.com/alpescraft-coding-dojos/">Alpes Craft coding dojos</a>, <a href="https://www.meetup.com/Software-Craftsmanship-Grenoble/">Software Crafting</a></li>
-      <li class="fragment">Autres : <a href="https://www.meetup.com/tupperlibre/">TupperLibre</a>, <a href="https://www.meetup.com/Turbine-Coop-Grenoble/">La Turbine.coop</a>, <a href="https://www.meetup.com/humantalks-grenoble/">Human Talks</a>, <a href="https://www.meetup.com/nightclazz-by-zenikagrenoble/">NightClazz Zenika</a>, ...</li>
-    </ul>
-  </li>
-  <li class="fragment">Autres villes : Lyon, Genève, ...</li>
-</ul>
+Conférences : Alpes Craft, SnowCamp, ~~Agile Grenoble~~
+
+<img src="./meetups grenoble décembre 2026.png" alt="" class="r-stretch" />
+
+Autres villes : Lyon, Genève, ...
 
 ---
 
@@ -518,3 +519,20 @@ eh bien voilà plein de ressources !
 
 <!-- .slide: data-background-image="./craig-minkley-RdiiScJJUEo-unsplash.jpg" -->
 # Questions et débat
+
+
+---
+
+Cadre pédagogique :
+
+L'objectif est d'introduire aux étudiants la méthodologie Agile, qu'ils 
+n'ont pour la plupart jamais rencontrée. Disons présenter les grandes 
+lignes, éventuellement une ou plusieurs variantes (Scrum, Kanban, etc.), 
+et puis la façon dont en pratique cela se passe en entreprise pour des 
+informaticiens en te basant sur ton expérience. Au 2nd semestre, 
+certains étudiants feront des stages courts en entreprise, et peuvent 
+être dans des équipes Agile, donc le but est qu'ils aient déjà un peu vu 
+/ compris comment ça fonctionne.
+
+Je reste assez flou pour 2 raisons : 1. je te laisse faire comme tu 
+préfères, je ne veux pas t'imposer quoi que ce soit ; 2. [redacted].
