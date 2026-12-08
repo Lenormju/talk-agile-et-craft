@@ -46,43 +46,6 @@
 
 -v-
 
-## Qui a une vision négative de l' "Agile" ?
-
-<img src="./md-duran-4KGkdzB5N78-unsplash.jpg" alt="Levez votre bras gauche." class="r-stretch" style="transform: scaleX(-1);" />
-
--v-
-
-## Qui a déjà vu un projet couler ?
-
-<img src="./md-duran-4KGkdzB5N78-unsplash.jpg" alt="Levez votre bras droit." class="r-stretch" />
-
-Notes:
-budget, deadline, bugs, features promises non délivrées, motivation, ...
-
--v-
-
-## Qui a déjà vu un projet parfait ?
-
-<img src="./brigitte-elsner-GUodDiHXmQA-unsplash.jpg" alt="Debout." class="r-stretch" />
-
-Notes:
-budget tenu, avant la deadline, où tout a été fait selon le plan initial, pas plus pas moins, utilisateurs satisfaits ...
-
--v-
-
-## Constat
-
-- debout  <!-- .element: class="fragment" -->
-- bras gauches  <!-- .element: class="fragment" -->
-- bras droits  <!-- .element: class="fragment" -->
-
-Notes:
-pas assez de personnes debout<br/>
-trop de bras gauches<br/>
-pas assez de bras droits<br/>
-
--v-
-
 ## Solution ?
 
 <img src="./petr-ruzicka-Pg7_TlRk55s-unsplash.jpg" alt="Être Agile !" class="r-stretch" />
